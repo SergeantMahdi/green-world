@@ -1,11 +1,30 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
 
+:root {
+  --background-color: #F9F9F9;
+  --text-dark: #000;
+  --text-light: #fff;
+  --primary-color-900: #71D94F;
+  --primary-color-800: #83ED60;
+  --primary-color-700: #96F078;
+  --primary-color-600: #A8F090;
+  --primary-color-500: #B9EFA7;
+  --primary-color-400: #CCEEC0;
+  --primary-color-300: #EEF8EF;
+  --primary-color-200: #F9F9F9;
+  --primary-color-100: #ffffff;
+  --danger-color: #DC2929;
+  --gray-color: #8F8C8C;
+}
+
 @theme inline {
   --font-serif: "Noto Serif", ui-serif, Georgia, serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
+  background-color: var(--background-color);
+  color: var(--text-dark);
   font-family: "Inter", Arial, Helvetica, sans-serif;
 }
