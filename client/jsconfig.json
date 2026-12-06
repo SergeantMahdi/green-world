@@ -13,6 +13,12 @@
       "@/hooks": [
         "./src/hooks/"
       ],
+      "@/libs": [
+        "./src/libraries/"
+      ],
+      "@/actions": [
+        "./src/actions/"
+      ],
       "@/*": [
         "./src/*"
       ]
