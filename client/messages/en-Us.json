@@ -1,0 +1,14 @@
+{
+    "Navbar": {
+        "about": "About Us",
+        "approach": "Our Approach",
+        "language": "Language",
+        "contact": "Contact Us"
+    },
+    "HomePage": {
+        "hero": {
+            "title": "One Seed, A Boundless Forest",
+            "description": "Green World is a Finland-based company that formulates clay seed balls and scatters them by using advanced drones on hard-to-reach terrain at lower cost than traditional ways."
+        }
+    }
+}
