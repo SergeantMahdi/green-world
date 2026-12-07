@@ -14,10 +14,6 @@ export const routing = defineRouting({
             "fi-Fi": "Noin",
             "fa-Ir": "رویکرد-ما",
         },
-        "our-approach": {
-            "fi-Fi": "meidän-lähestymistapamme",
-            "fa-Ir": "رویکرد-ما",
-        },
         "contact": {
             "fi-Fi": "ota-yhteyttä",
             "fa-Ir": "تماس-بگیرید",
