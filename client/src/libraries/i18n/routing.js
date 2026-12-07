@@ -5,18 +5,18 @@ export const routing = defineRouting({
     defaultLocale: "en-Us",
     pathnames: {
         "/": "/",
-        "about": {
-            "fi-Fi": "Noin",
-            "fa-Ir": "درباره",
+        "/about": {
+            "fi-Fi": "/tietoa-meista",
+            "fa-Ir": "/درباره",
         },
 
-        "our-approach": {
-            "fi-Fi": "Noin",
-            "fa-Ir": "رویکرد-ما",
+        "/our-approach": {
+            "fi-Fi": "/meidan-lähestymistapamme",
+            "fa-Ir": "/رویکرد-ما",
         },
-        "contact": {
-            "fi-Fi": "ota-yhteyttä",
-            "fa-Ir": "تماس-بگیرید",
+        "/contact": {
+            "fi-Fi": "/ota-yhteytta",
+            "fa-Ir": "/تماس-با-ما",
         },
 
     }
