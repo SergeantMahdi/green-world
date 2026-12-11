@@ -14,17 +14,17 @@ import { toStandardLanguage } from "@/utilities/utilities";
 import Navbar from "@/components/navbar/navbar";
 
 const inter = Inter({
-    variable: "--font-inter",
-    subset: ["latin"]
+    variable: "--next-font-inter",
+    subsets: ["latin"],
 });
 
 const notoSerif = Noto_Serif({
-    variable: "--font-noto-serif",
-    subsets: ["latin"]
+    variable: "--next-font-noto-serif",
+    subsets: ["latin"],
 });
 
 const vazirmatn = Vazirmatn({
-    variable: "--font-vazirmatn",
+    variable: "--next-font-vazirmatn",
     subsets: ["arabic"],
 });
 
