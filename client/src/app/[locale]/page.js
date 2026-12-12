@@ -7,7 +7,7 @@ import mappingImage from "@/assets/images/map-land.webp"
 import formulatingImage from "@/assets/images/formulating-seed-ball.webp"
 import droneImage from "@/assets/images/disperse-with-drone.webp"
 import ProcessList from "@/components/processItems/processList";
-import { PrimaryButton, SecondaryButton } from "@/components/buttons/buttons";
+import { PrimaryButton, ActionButton } from "@/components/buttons/buttons";
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import { FeatureList, FeatureItem } from "@/components/feature/feature";
 
@@ -61,14 +61,14 @@ export default async function Home() {
             {translate("hero.contact")}
           </PrimaryButton>
 
-          <SecondaryButton
+          <ActionButton
             href="/our-approach"
             icon={true}
             hover={true}
             iconColor="white"
           >
             {translate("hero.approach")}
-          </SecondaryButton>
+          </ActionButton>
         </div>
       </section>
 
@@ -79,13 +79,13 @@ export default async function Home() {
             title={translate("process.title")}
             description={translate("process.description")}
           />
-          <SecondaryButton
+          <ActionButton
             href="/our-approach"
             icon={true}
             hover={false}
             iconColor="black">
             {translate("hero.approach")}
-          </SecondaryButton>
+          </ActionButton>
         </div>
 
         <ProcessList>

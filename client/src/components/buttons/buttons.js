@@ -15,7 +15,7 @@ export function PrimaryButton({ href, children }) {
     )
 }
 
-export function SecondaryButton({ href, icon = true, hover = true, iconColor = "white", children }) {
+export function ActionButton({ href, icon = true, hover = true, iconColor = "white", children }) {
     return (
         <Link
             dir="ltr"
