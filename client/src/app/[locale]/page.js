@@ -66,7 +66,7 @@ export default async function Home() {
 
       <section
         className="flex flex-col w-full justify-center items-center gap-(--gap-items-phone) section-padding ">
-        <div className="flex-col step-md:flex-row w-full flex justify-between max-w sm:px-(--paddingX-phone)">
+        <div className="flex-col step-md:flex-row w-full flex justify-between max-w ">
           <div>
             <h2 className="mb-4">
               {translate("process.title")}
