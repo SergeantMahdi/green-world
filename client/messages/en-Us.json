@@ -12,6 +12,32 @@
             "description": "Green World is a Finland-based company that formulates clay seed balls and scatters them by using advanced drones on hard-to-reach terrain at lower cost than traditional ways.",
             "contact": "Get in touch",
             "approach": "Our method"
+        },
+        "process": {
+            "title": "How It Works",
+            "description": "Our process takes you from custom-formulated seed balls to a growing forest, with every step planned, tracked, and built for results.",
+            "steps": {
+                "step1": {
+                    "counter": "1",
+                    "title": "Examine The Land",
+                    "description": "We assess the terrain, climate and soil quality of your land. This lets us formulate seed balls matched to the exact conditions where they’ll grow."
+                },
+                "step2": {
+                    "counter": "2",
+                    "title": "Map The Land",
+                    "description": "A drone survey captures your land’s shape, slope, and vegetation in detail. The resulting map shows us exactly where to drop each seed ball."
+                },
+                "step3": {
+                    "counter": "3",
+                    "title": "Formulate The Seed Balls",
+                    "description": "Our specialists determine the seed ball materials and their ratio, based on the weather temperature , rainfall and soil acidity."
+                },
+                "step4": {
+                    "counter": "4",
+                    "title": "Disperse By Drone",
+                    "description": "Following the map from step two, drones scatter the seed balls across your land, including areas people can’t reach on foot. Planting is fast, precise, and needs no large field crew."
+                }
+            }
         }
     }
 }

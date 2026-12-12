@@ -12,6 +12,32 @@
             "description": "Green World on suomalainen yritys, joka valmistaa savipalloja ja levittää niitä kehittyneillä droneilla vaikeasti tavoitettavaan maastoon perinteisiä menetelmiä edullisemmin.",
             "contact": "Ota yhteyttä",
             "approach": "Meidän menetelmämme"
+        },
+        "process": {
+            "title": "Näin se toimii",
+            "description": "Prosessimme vie sinut räätälöidyistä siemenpalloista kasvavaan metsään – jokainen vaihe on suunniteltu, seurattu ja rakennettu tuloksia varten.",
+            "steps": {
+                "step1": {
+                    "counter": "1",
+                    "title": "Tutki maasto",
+                    "description": "Arvioimme maasi pinnanmuodot, ilmaston ja maaperän laadun. Näin voimme koostaa siemenpallot, jotka vastaavat juuri niiden kasvuympäristön olosuhteita."
+                },
+                "step2": {
+                    "counter": "2",
+                    "title": "Kartoita alue",
+                    "description": "Droonikartoitus tallentaa maasi muodon, kaltevuuden ja kasvillisuuden yksityiskohtaisesti. Syntyvä kartta näyttää tarkalleen, mihin kukin siemenpallo pudotetaan."
+                },
+                "step3": {
+                    "counter": "3",
+                    "title": "Koosta siemenpallot",
+                    "description": "Asiantuntijamme määrittävät siemenpallojen materiaalit ja niiden sekoitussuhteen ilman lämpötilan, sademäärän ja maaperän happamuuden perusteella."
+                },
+                "step4": {
+                    "counter": "4",
+                    "title": "Levitä droonilla",
+                    "description": "Toisen vaiheen karttaa seuraten droonit levittävät siemenpallot kaikkialle maallesi, myös alueille, joille ei pääse jalan. Istutus on nopeaa ja tarkkaa, eikä vaadi suurta maastotiimiä."
+                }
+            }
         }
     }
 }

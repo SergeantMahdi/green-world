@@ -1,8 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Vazirmatn:wght@100..900&display=swap');
 @import "tailwindcss";
 
 :root {
-  --font-body: "Inter", Arial, Helvetica, sans-serif;
   --background-color: #F9F9F9;
   --text-dark: #000;
   --text-light: #fff;
@@ -21,21 +19,126 @@
   --danger-color-600: hsl(0, 72%, 66%);
   --danger-color-500: hsl(0, 72%, 71%);
   --gray-color: #8F8C8C;
+
+  --max-width: 77.25rem;
+
+  --paddingX-phone: 16px;
+  --paddingX-tablet: 36px;
+  --paddingX-desktop: 246px;
+
+  /*smallest size of each heading*/
+  --h1-size: 2.25rem;
+  --h2-size: 1.5rem;
+  --h3-size: 1.25rem;
+
+
+
+  /*Image on different devices*/
+  --image-w-phone: 100%;
+  --image-h-phone: 236px;
+  --image-w-tablet: 100%;
+  --image-h-tablet: 336px;
+  --image-w-desktop: 306px;
+  --image-h-desktop: 186px;
+
+
+
+  --gap-items-desktop: 160px;
+  --gap-items-phone: 76px;
 }
+
+/*Tailwind utilities*/
 
 @theme inline {
-  --font-serif: "Noto Serif", ui-serif, Georgia, serif;
-  --font-sans: "Inter", Arial, Helvetica, sans-serif;
-  --font-vazirmatn: "Vazirmatn", "Noto Sans Arabic", Tahoma, sans-serif;
-}
-
-:lang(fa) {
-  --font-body: var(--font-vazirmatn), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--next-font-inter), Arial, Helvetica, sans-serif;
+  --font-serif: var(--next-font-noto-serif), ui-serif, Georgia, serif;
+  --font-persian: var(--next-font-vazirmatn), Tahoma, sans-serif;
 }
 
 
-body {
-  background-color: var(--background-color);
-  color: var(--text-dark);
-  font-family: var(--font-body);
+@theme {
+  --breakpoint-nav-sm: 50.125rem;
+  --breakpoint-step-md: 60.25rem;
+}
+
+/*General styling*/
+
+@media (min-width: 40rem) {
+  :root {
+    --h1-size: 4rem;
+    --h2-size: 2.25rem;
+    --h3-size: 1.5rem;
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--background-color);
+    color: var(--text-dark);
+    font-family: var(--next-font-inter), Arial, Helvetica, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--next-font-noto-serif), Georgia, serif;
+  }
+
+  h1 {
+    font-size: var(--h1-size);
+  }
+
+  h2 {
+    font-size: var(--h2-size);
+  }
+
+  h3 {
+    font-size: var(--h3-size);
+  }
+
+  :lang(fa) {
+    font-family: var(--next-font-vazirmatn), Tahoma, sans-serif;
+  }
+}
+
+/*Custom reusable classes*/
+
+.transition-smooth {
+  @apply duration-300 ease-in-out;
+}
+
+.section-padding {
+  @apply px-[var(--paddingX-phone)] sm:px-[var(--paddingX-tablet)];
+}
+
+.max-w {
+  /*Used for all parent containers except top sections to keep the styling in wide screens*/
+  @apply max-w-[var(--max-width)];
+}
+
+.image {
+  object-fit: cover;
+  object-position: center;
+}
+
+.image-size {
+  width: var(--image-w-phone);
+  height: var(--image-h-phone);
+}
+
+@media (min-width: 40rem) {
+  .image-size {
+    width: var(--image-w-tablet);
+    height: var(--image-h-tablet);
+  }
+}
+
+@media (min-width: 60.25rem) {
+  .image-size {
+    width: var(--image-w-desktop);
+    height: var(--image-h-desktop);
+  }
 }
