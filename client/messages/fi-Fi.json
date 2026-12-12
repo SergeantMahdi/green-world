@@ -9,7 +9,9 @@
     "HomePage": {
         "hero": {
             "title": "Yksi siemen, rajaton metsä",
-            "description": "Green World on suomalainen yritys, joka valmistaa savipalloja ja levittää niitä kehittyneillä droneilla vaikeasti tavoitettavaan maastoon perinteisiä menetelmiä edullisemmin."
+            "description": "Green World on suomalainen yritys, joka valmistaa savipalloja ja levittää niitä kehittyneillä droneilla vaikeasti tavoitettavaan maastoon perinteisiä menetelmiä edullisemmin.",
+            "contact": "Ota yhteyttä",
+            "approach": "Meidän menetelmämme"
         }
     }
 }
