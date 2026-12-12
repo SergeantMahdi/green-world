@@ -56,6 +56,11 @@
                 "feature3": "Seuraa kartoituskarttaa tarkan sijoittelun varmistamiseksi",
                 "feature4": "Kattaa suuria alueita lyhyemmässä ajassa"
             }
+        },
+        "team": {
+            "title": "Tiimi",
+            "description": "Jokaisen metsän takana on asiantuntijatiimi, joka tutkii maaperäsi, suunnittelee siemenet ja lennättää droonia. Lue lisää yrityksestämme, perustajastamme ja missiostamme.",
+            "button": "Lue lisää meistä"
         }
     }
 }

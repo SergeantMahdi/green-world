@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import "./homepage.css"
-import Image from "next/image";
+import teamImage from "@/assets/images/team-work-3.webp"
 import ProcessItem from "@/components/processItems/processItem";
 import examineImage from "@/assets/images/soil-examination.webp"
 import mappingImage from "@/assets/images/map-land.webp"
@@ -10,6 +10,7 @@ import ProcessList from "@/components/processItems/processList";
 import { PrimaryButton, ActionButton } from "@/components/buttons/buttons";
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import { FeatureList, FeatureItem } from "@/components/feature/feature";
+import Spotlight from "@/components/spotlight/spotlight";
 
 
 const steps = [
@@ -132,6 +133,17 @@ export default async function Home() {
             </FeatureList>
           </div>
         </div>
+      </section>
+
+      <section
+        className="w-full flex justify-center items-center section-padding">
+        <Spotlight
+          title={translate("team.title")}
+          description={translate("team.description")}
+          href={"/about"}
+          imageSrc={teamImage}
+          linkLabel={translate("team.button")}
+        />
       </section>
     </main>
   );

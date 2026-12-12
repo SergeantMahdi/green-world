@@ -56,6 +56,11 @@
                 "feature3": "Follows the survey map for precise placement",
                 "feature4": "Covers large areas in less time"
             }
+        },
+        "team": {
+            "title": "The Team",
+            "description": "Behind every forest, there is a team of specialists who study your land, design the seeds and fly the drone. Find out more about our company, founder and mission.",
+            "button": "Know more about us"
         }
     }
 }
