@@ -11,7 +11,7 @@ export default function Spotlight({ title, description, href, linkLabel, imageSr
                     {linkLabel}
                 </SecondaryButton>
             </div>
-            <div className="relative image-size md:!w-[464px] !h-[356px] rounded-lg overflow-hidden shadow-md">
+            <div className="relative image-size md:!w-[464px] md:!h-[356px] rounded-lg overflow-hidden shadow-md">
                 <Image
                     className="image"
                     loading="lazy"
