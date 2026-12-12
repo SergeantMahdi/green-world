@@ -8,6 +8,7 @@ import formulatingImage from "@/assets/images/formulating-seed-ball.webp"
 import droneImage from "@/assets/images/disperse-with-drone.webp"
 import ProcessList from "@/components/processItems/processList";
 import { PrimaryButton, SecondaryButton } from "@/components/buttons/buttons";
+import SectionHeader from "@/components/sectionHeader/sectionHeader";
 
 
 const steps = [
@@ -68,12 +69,7 @@ export default async function Home() {
         className="flex flex-col w-full justify-center items-center gap-(--gap-items-phone) section-padding ">
         <div className="flex-col step-md:flex-row w-full flex justify-between max-w ">
           <div>
-            <h2 className="mb-4">
-              {translate("process.title")}
-            </h2>
-            <p className="max-w-[75ch]">
-              {translate("process.description")}
-            </p>
+            <SectionHeader title={translate("process.title")} description={translate("process.description")} />
           </div>
           <SecondaryButton
             href="/our-approach"
