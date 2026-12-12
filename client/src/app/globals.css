@@ -45,6 +45,7 @@
 
   --gap-items-desktop: 160px;
   --gap-items-phone: 76px;
+  --gap-main: 36px;
 }
 
 /*Tailwind utilities*/
@@ -63,13 +64,7 @@
 
 /*General styling*/
 
-@media (min-width: 40rem) {
-  :root {
-    --h1-size: 4rem;
-    --h2-size: 2.25rem;
-    --h3-size: 1.5rem;
-  }
-}
+
 
 @layer base {
   body {
@@ -99,8 +94,25 @@
     font-size: var(--h3-size);
   }
 
+  main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-items-phone);
+  }
+
+
+
   :lang(fa) {
     font-family: var(--next-font-vazirmatn), Tahoma, sans-serif;
+  }
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --h1-size: 4rem;
+    --h2-size: 2.25rem;
+    --h3-size: 1.5rem;
+    --gap-main: 76px;
   }
 }
 

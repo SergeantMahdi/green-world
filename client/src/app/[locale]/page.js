@@ -35,8 +35,7 @@ export default async function Home() {
   const translate = await getTranslations("HomePage");
 
   return (
-    <main
-      className="flex flex-col gap-(--gap-items-phone) sm:gap-(--gap-items-desktop)">
+    <main>
       <section
         className=" section-padding flex flex-col justify-center items-center gap-4 text-white h-screen w-full bg-image">
         <h1
