@@ -9,6 +9,7 @@ import droneImage from "@/assets/images/disperse-with-drone.webp"
 import ProcessList from "@/components/processItems/processList";
 import { PrimaryButton, SecondaryButton } from "@/components/buttons/buttons";
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
+import { FeatureList, FeatureItem } from "@/components/feature/feature";
 
 
 const steps = [
@@ -28,6 +29,13 @@ const steps = [
     key: "step4",
     image: droneImage,
   }
+];
+
+const featuresKey = [
+  "feature1",
+  "feature2",
+  "feature3",
+  "feature4",
 ]
 
 
@@ -67,9 +75,10 @@ export default async function Home() {
       <section
         className="flex flex-col w-full justify-center items-center gap-(--gap-items-phone) section-padding ">
         <div className="flex-col step-md:flex-row w-full flex justify-between max-w ">
-          <div>
-            <SectionHeader title={translate("process.title")} description={translate("process.description")} />
-          </div>
+          <SectionHeader
+            title={translate("process.title")}
+            description={translate("process.description")}
+          />
           <SecondaryButton
             href="/our-approach"
             icon={true}
@@ -90,6 +99,39 @@ export default async function Home() {
           ))
           }
         </ProcessList>
+      </section>
+
+      <section className="w-full flex justify-center bg-(--primary-color-300) section-padding py-[76px]">
+        <div className="max-w w-full flex flex-col gap-(--gap-items-phone)">
+          <SectionHeader
+            title={translate("feature.title")}
+            description={translate("feature.description")} />
+
+          <div className="flex flex-col md:flex-row justify-between rounded-xl overflow-hidden shadow-md">
+            <FeatureList
+              title={translate("feature.drone.title")}
+              bgColor="white">
+              {
+                featuresKey.map(item => (
+                  <FeatureItem
+                    key={item}
+                    text={translate(`feature.drone.${item}`)} />
+                ))
+              }
+            </FeatureList>
+            <FeatureList
+              title={translate("feature.seedBall.title")}
+              bgColor="green">
+              {
+                featuresKey.map(item => (
+                  <FeatureItem
+                    key={item}
+                    text={translate(`feature.drone.${item}`)} />
+                ))
+              }
+            </FeatureList>
+          </div>
+        </div>
       </section>
     </main>
   );

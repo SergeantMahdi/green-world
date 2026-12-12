@@ -38,6 +38,24 @@
                     "description": "Following the map from step two, drones scatter the seed balls across your land, including areas people can’t reach on foot. Planting is fast, precise, and needs no large field crew."
                 }
             }
+        },
+        "feature": {
+            "title": "Why Seed Balls and Drones",
+            "description": "Seed balls and drones solve the biggest problems of traditional planting: high cost, limited access, and slow results.",
+            "seedBall": {
+                "title": "Clay Seed Balls",
+                "feature1": "Feed each seed with compost and minerals from day one",
+                "feature2": "Protect seeds inside a clay shell",
+                "feature3": "Match the formula to your land’s climate and soil",
+                "feature4": "Need little upkeep after planting"
+            },
+            "drone": {
+                "title": "Drone",
+                "feature1": "Reduces the need for large field crews",
+                "feature2": "Has access to hard-to-reach areas",
+                "feature3": "Follows the survey map for precise placement",
+                "feature4": "Covers large areas in less time"
+            }
         }
     }
 }

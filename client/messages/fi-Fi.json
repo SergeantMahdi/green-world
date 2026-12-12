@@ -38,6 +38,24 @@
                     "description": "Toisen vaiheen karttaa seuraten droonit levittävät siemenpallot kaikkialle maallesi, myös alueille, joille ei pääse jalan. Istutus on nopeaa ja tarkkaa, eikä vaadi suurta maastotiimiä."
                 }
             }
+        },
+        "feature": {
+            "title": "Miksi siemenpallot ja droonit",
+            "description": "Siemenpallot ja droonit ratkaisevat perinteisen istutuksen suurimmat ongelmat: korkeat kustannukset, rajallisen saavutettavuuden ja hitaat tulokset.",
+            "seedBall": {
+                "title": "Savisiemenpallot",
+                "feature1": "Ravitsevat jokaista siementä kompostilla ja kivennäisaineilla ensimmäisestä päivästä lähtien",
+                "feature2": "Suojaavat siemeniä savikuoren sisällä",
+                "feature3": "Mukauttavat koostumuksen maaperäsi ja ilmastosi mukaan",
+                "feature4": "Vaatii vain vähän ylläpitoa istutuksen jälkeen"
+            },
+            "drone": {
+                "title": "Drooni",
+                "feature1": "Vähentää suurten maastoryhmien tarvetta",
+                "feature2": "Pääsee vaikeakulkuisille alueille",
+                "feature3": "Seuraa kartoituskarttaa tarkan sijoittelun varmistamiseksi",
+                "feature4": "Kattaa suuria alueita lyhyemmässä ajassa"
+            }
         }
     }
 }
