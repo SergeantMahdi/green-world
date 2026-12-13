@@ -6,6 +6,32 @@
         "language": "Kieli",
         "contact": "Ota yhteyttä"
     },
+    "Footer": {
+        "company": {
+            "title": "Yritys",
+            "links": {
+                "link1": "Etusivu",
+                "link2": "Tietoa yrityksestämme",
+                "link3": "Toimintatapamme",
+                "link4": "Ota yhteyttä"
+            }
+        },
+        "external": {
+            "title": "Ulkoiset resurssit",
+            "links": {
+                "link1": "Savisiemenpallojen historia",
+                "link2": "Maatalousdroonit"
+            }
+        },
+        "contact": {
+            "title": "Yhteystiedot",
+            "country": "Suomi"
+        },
+        "developer": {
+            "title": "Tehty rakkaudella",
+            "name": "Mahdi Sartipzadeh"
+        }
+    },
     "HomePage": {
         "hero": {
             "title": "Yksi siemen, rajaton metsä",

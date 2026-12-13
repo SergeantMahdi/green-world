@@ -6,6 +6,32 @@
         "language": "Language",
         "contact": "Contact Us"
     },
+    "Footer": {
+        "company": {
+            "title": "Company",
+            "links": {
+                "link1": "Home",
+                "link2": "About Our Company",
+                "link3": "Our Approach",
+                "link4": "Contact Us"
+            }
+        },
+        "external": {
+            "title": "External Resources",
+            "links": {
+                "link1": "History Of Clay Seed Balls",
+                "link2": "Agricultural Drones"
+            }
+        },
+        "contact": {
+            "title": "Contact Information",
+            "country": "Finland"
+        },
+        "developer": {
+            "title": "Made With Love By",
+            "name": "Mahdi Sartipzadeh"
+        }
+    },
     "HomePage": {
         "hero": {
             "title": "One Seed, A Boundless Forest",
