@@ -21,7 +21,7 @@ export default function Navbar() {
     return (
         <header
             dir="ltr"
-            className={`z-1000 fixed w-full ${scrolled ? "bg-(--background-color) text-black border-b-1 border-(--gray-color)" : "text-white"}`}>
+            className={`z-1000 fixed w-full  transition-colors border-b-1 transition-smooth ${scrolled ? "bg-(--background-color) text-black border-(--gray-color)" : " border-transparent text-white"}`}>
             <nav
                 className="flex py-1 justify-between px-(--nav-paddingX-mobile) sm:px-(--nav-paddingX-desktop)">
                 <Link href="/">

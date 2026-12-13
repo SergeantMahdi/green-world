@@ -6,10 +6,92 @@
         "language": "Language",
         "contact": "Contact Us"
     },
+    "Footer": {
+        "company": {
+            "title": "Company",
+            "links": {
+                "link1": "Home",
+                "link2": "About Our Company",
+                "link3": "Our Approach",
+                "link4": "Contact Us"
+            }
+        },
+        "external": {
+            "title": "External Resources",
+            "links": {
+                "link1": "History Of Clay Seed Balls",
+                "link2": "Agricultural Drones"
+            }
+        },
+        "contact": {
+            "title": "Contact Information",
+            "country": "Finland"
+        },
+        "developer": {
+            "title": "Made With Love By",
+            "name": "Mahdi Sartipzadeh"
+        }
+    },
     "HomePage": {
         "hero": {
             "title": "One Seed, A Boundless Forest",
-            "description": "Green World is a Finland-based company that formulates clay seed balls and scatters them by using advanced drones on hard-to-reach terrain at lower cost than traditional ways."
+            "description": "Green World is a Finland-based company that formulates clay seed balls and scatters them by using advanced drones on hard-to-reach terrain at lower cost than traditional ways.",
+            "contact": "Get in touch",
+            "approach": "Our method"
+        },
+        "process": {
+            "title": "How It Works",
+            "description": "Our process takes you from custom-formulated seed balls to a growing forest, with every step planned, tracked, and built for results.",
+            "steps": {
+                "step1": {
+                    "counter": "1",
+                    "title": "Examine The Land",
+                    "description": "We assess the terrain, climate and soil quality of your land. This lets us formulate seed balls matched to the exact conditions where they’ll grow."
+                },
+                "step2": {
+                    "counter": "2",
+                    "title": "Map The Land",
+                    "description": "A drone survey captures your land’s shape, slope, and vegetation in detail. The resulting map shows us exactly where to drop each seed ball."
+                },
+                "step3": {
+                    "counter": "3",
+                    "title": "Formulate The Seed Balls",
+                    "description": "Our specialists determine the seed ball materials and their ratio, based on the weather temperature , rainfall and soil acidity."
+                },
+                "step4": {
+                    "counter": "4",
+                    "title": "Disperse By Drone",
+                    "description": "Following the map from step two, drones scatter the seed balls across your land, including areas people can’t reach on foot. Planting is fast, precise, and needs no large field crew."
+                }
+            }
+        },
+        "feature": {
+            "title": "Why Seed Balls and Drones",
+            "description": "Seed balls and drones solve the biggest problems of traditional planting: high cost, limited access, and slow results.",
+            "seedBall": {
+                "title": "Clay Seed Balls",
+                "feature1": "Feed each seed with compost and minerals from day one",
+                "feature2": "Protect seeds inside a clay shell",
+                "feature3": "Match the formula to your land’s climate and soil",
+                "feature4": "Need little upkeep after planting"
+            },
+            "drone": {
+                "title": "Drone",
+                "feature1": "Reduces the need for large field crews",
+                "feature2": "Has access to hard-to-reach areas",
+                "feature3": "Follows the survey map for precise placement",
+                "feature4": "Covers large areas in less time"
+            }
+        },
+        "team": {
+            "title": "The Team",
+            "description": "Behind every forest, there is a team of specialists who study your land, design the seeds and fly the drone. Find out more about our company, founder and mission.",
+            "button": "Know more about us"
+        },
+        "contact": {
+            "title": "Talk To Our Specialists",
+            "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
+            "button": "Get in touch"
         }
     }
 }

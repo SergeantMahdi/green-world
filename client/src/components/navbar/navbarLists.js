@@ -42,7 +42,7 @@ export function NavbarLinkListMobile({ scrolled, setIsMenuOpen, isMenuOpen }) {
 
     return (
         <div
-            className={`${isMenuOpen ? "translate-y-[0%]" : "translate-y-[-150%]"} transition-[translate] transition-smooth flex flex-col gap-(--nav-items-gap) items-center absolute top-0 right-0 w-full h-screen text-black bg-(--background-color)`}>
+            className={`${isMenuOpen ? "translate-y-[0%]" : "translate-y-[-150%]"} transition-[translate] transition-smooth flex nav-sm:hidden pb-10 flex-col gap-(--nav-items-gap) items-center absolute top-0 overflow-x-scroll right-0 w-full min-h-screen h-full text-black bg-(--background-color)`}>
 
             <div
                 className="px-(--nav-paddingX-mobile) sm:px-(--nav-paddingX-desktop) w-full bg-(--primary-color-900) flex justify-end py-4">

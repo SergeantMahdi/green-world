@@ -6,10 +6,92 @@
         "language": "Kieli",
         "contact": "Ota yhteyttä"
     },
+    "Footer": {
+        "company": {
+            "title": "Yritys",
+            "links": {
+                "link1": "Etusivu",
+                "link2": "Tietoa yrityksestämme",
+                "link3": "Toimintatapamme",
+                "link4": "Ota yhteyttä"
+            }
+        },
+        "external": {
+            "title": "Ulkoiset resurssit",
+            "links": {
+                "link1": "Savisiemenpallojen historia",
+                "link2": "Maatalousdroonit"
+            }
+        },
+        "contact": {
+            "title": "Yhteystiedot",
+            "country": "Suomi"
+        },
+        "developer": {
+            "title": "Tehty rakkaudella",
+            "name": "Mahdi Sartipzadeh"
+        }
+    },
     "HomePage": {
         "hero": {
             "title": "Yksi siemen, rajaton metsä",
-            "description": "Green World on suomalainen yritys, joka valmistaa savipalloja ja levittää niitä kehittyneillä droneilla vaikeasti tavoitettavaan maastoon perinteisiä menetelmiä edullisemmin."
+            "description": "Green World on suomalainen yritys, joka valmistaa savipalloja ja levittää niitä kehittyneillä droneilla vaikeasti tavoitettavaan maastoon perinteisiä menetelmiä edullisemmin.",
+            "contact": "Ota yhteyttä",
+            "approach": "Meidän menetelmämme"
+        },
+        "process": {
+            "title": "Näin se toimii",
+            "description": "Prosessimme vie sinut räätälöidyistä siemenpalloista kasvavaan metsään – jokainen vaihe on suunniteltu, seurattu ja rakennettu tuloksia varten.",
+            "steps": {
+                "step1": {
+                    "counter": "1",
+                    "title": "Tutki maasto",
+                    "description": "Arvioimme maasi pinnanmuodot, ilmaston ja maaperän laadun. Näin voimme koostaa siemenpallot, jotka vastaavat juuri niiden kasvuympäristön olosuhteita."
+                },
+                "step2": {
+                    "counter": "2",
+                    "title": "Kartoita alue",
+                    "description": "Droonikartoitus tallentaa maasi muodon, kaltevuuden ja kasvillisuuden yksityiskohtaisesti. Syntyvä kartta näyttää tarkalleen, mihin kukin siemenpallo pudotetaan."
+                },
+                "step3": {
+                    "counter": "3",
+                    "title": "Koosta siemenpallot",
+                    "description": "Asiantuntijamme määrittävät siemenpallojen materiaalit ja niiden sekoitussuhteen ilman lämpötilan, sademäärän ja maaperän happamuuden perusteella."
+                },
+                "step4": {
+                    "counter": "4",
+                    "title": "Levitä droonilla",
+                    "description": "Toisen vaiheen karttaa seuraten droonit levittävät siemenpallot kaikkialle maallesi, myös alueille, joille ei pääse jalan. Istutus on nopeaa ja tarkkaa, eikä vaadi suurta maastotiimiä."
+                }
+            }
+        },
+        "feature": {
+            "title": "Miksi siemenpallot ja droonit",
+            "description": "Siemenpallot ja droonit ratkaisevat perinteisen istutuksen suurimmat ongelmat: korkeat kustannukset, rajallisen saavutettavuuden ja hitaat tulokset.",
+            "seedBall": {
+                "title": "Savisiemenpallot",
+                "feature1": "Ravitsevat jokaista siementä kompostilla ja kivennäisaineilla ensimmäisestä päivästä lähtien",
+                "feature2": "Suojaavat siemeniä savikuoren sisällä",
+                "feature3": "Mukauttavat koostumuksen maaperäsi ja ilmastosi mukaan",
+                "feature4": "Vaatii vain vähän ylläpitoa istutuksen jälkeen"
+            },
+            "drone": {
+                "title": "Drooni",
+                "feature1": "Vähentää suurten maastoryhmien tarvetta",
+                "feature2": "Pääsee vaikeakulkuisille alueille",
+                "feature3": "Seuraa kartoituskarttaa tarkan sijoittelun varmistamiseksi",
+                "feature4": "Kattaa suuria alueita lyhyemmässä ajassa"
+            }
+        },
+        "team": {
+            "title": "Tiimi",
+            "description": "Jokaisen metsän takana on asiantuntijatiimi, joka tutkii maaperäsi, suunnittelee siemenet ja lennättää droonia. Lue lisää yrityksestämme, perustajastamme ja missiostamme.",
+            "button": "Lue lisää meistä"
+        },
+        "contact": {
+            "title": "Keskustele asiantuntijoidemme kanssa",
+            "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
+            "button": "Ota yhteyttä"
         }
     }
 }
