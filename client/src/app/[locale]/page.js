@@ -11,6 +11,7 @@ import { PrimaryButton, ActionButton } from "@/components/buttons/buttons";
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import { FeatureList, FeatureItem } from "@/components/feature/feature";
 import Spotlight from "@/components/spotlight/spotlight";
+import ContactSection from "@/components/contact/contact";
 
 
 const steps = [
@@ -144,6 +145,14 @@ export default async function Home() {
           imageSrc={teamImage}
           linkLabel={translate("team.button")}
         />
+      </section>
+
+      <section className="bg-(--primary-color-300) py-[76px] sm:py-[160px] section-padding ">
+        <ContactSection
+          title={translate("contact.title")}
+          description={translate("contact.description")}
+          href="/contact"
+          label={translate("contact.button")} />
       </section>
     </main>
   );

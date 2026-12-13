@@ -61,6 +61,11 @@
             "title": "The Team",
             "description": "Behind every forest, there is a team of specialists who study your land, design the seeds and fly the drone. Find out more about our company, founder and mission.",
             "button": "Know more about us"
+        },
+        "contact": {
+            "title": "Talk To Our Specialists",
+            "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
+            "button": "Get in touch"
         }
     }
 }

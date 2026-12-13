@@ -61,6 +61,11 @@
             "title": "Tiimi",
             "description": "Jokaisen metsän takana on asiantuntijatiimi, joka tutkii maaperäsi, suunnittelee siemenet ja lennättää droonia. Lue lisää yrityksestämme, perustajastamme ja missiostamme.",
             "button": "Lue lisää meistä"
+        },
+        "contact": {
+            "title": "Keskustele asiantuntijoidemme kanssa",
+            "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
+            "button": "Ota yhteyttä"
         }
     }
 }
