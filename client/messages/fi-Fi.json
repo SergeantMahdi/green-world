@@ -32,6 +32,10 @@
             "name": "Mahdi Sartipzadeh"
         }
     },
+    "NotFound": {
+        "title": "Etsimääsi sivua ei löydy",
+        "button": "Palaa etusivulle"
+    },
     "HomePage": {
         "hero": {
             "title": "Yksi siemen, rajaton metsä",

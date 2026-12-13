@@ -32,6 +32,10 @@
             "name": "Mahdi Sartipzadeh"
         }
     },
+    "NotFound": {
+        "title": "The Page You're looking for doesn't exist",
+        "button": "Go Back Home"
+    },
     "HomePage": {
         "hero": {
             "title": "One Seed, A Boundless Forest",
