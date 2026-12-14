@@ -97,5 +97,11 @@
             "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
             "button": "Ota yhteyttä"
         }
+    },
+    "OurApproachPage": {
+        "hero": {
+            "title": "Toimintatapamme",
+            "description": "Lue lisää savisiemenpalloista ja niiden eduista tavallisiin siemeniin verrattuna."
+        }
     }
 }

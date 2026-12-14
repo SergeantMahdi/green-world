@@ -97,5 +97,11 @@
             "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
             "button": "Get in touch"
         }
+    },
+    "OurApproachPage": {
+        "hero": {
+            "title": "Our Approach",
+            "description": "Know more about clay seed balls and their advantages over ordinary seeds."
+        }
     }
 }
