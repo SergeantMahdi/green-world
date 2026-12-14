@@ -33,7 +33,7 @@ const steps = [
   }
 ];
 
-const featuresKey = [
+const featureKeys = [
   "feature1",
   "feature2",
   "feature3",
@@ -114,7 +114,7 @@ export default async function Home() {
               title={translate("feature.drone.title")}
               bgColor="white">
               {
-                featuresKey.map(item => (
+                featureKeys.map(item => (
                   <FeatureItem
                     key={item}
                     text={translate(`feature.drone.${item}`)} />
@@ -125,7 +125,7 @@ export default async function Home() {
               title={translate("feature.seedBall.title")}
               bgColor="green">
               {
-                featuresKey.map(item => (
+                featureKeys.map(item => (
                   <FeatureItem
                     key={item}
                     text={translate(`feature.drone.${item}`)} />
