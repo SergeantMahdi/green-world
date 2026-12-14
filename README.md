@@ -18,3 +18,7 @@ There'll be 2 separate apps in this project, client and admin. Both will be writ
 
 * Next.js
 * MongoDB
+
+## Projects
+
+[Clients' Website](./client/README.md)
