@@ -11,7 +11,7 @@ import { PrimaryButton, ActionButton } from "@/components/buttons/buttons";
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import { FeatureList, FeatureItem } from "@/components/feature/feature";
 import Spotlight from "@/components/spotlight/spotlight";
-import ContactSection from "@/components/contact/contact";
+import ContactSection from "@/components/contactSection/contactSection";
 
 
 const steps = [
