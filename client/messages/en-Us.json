@@ -106,6 +106,24 @@
         "seedBall": {
             "title": "“What Is a Clay Seed Ball”",
             "description": "A clay seed ball is a seed wrapped in a small shell of clay, compost, and minerals. The shell protects the seed from heat, cold, and hungry animals, and keeps it supplied with nutrients. When rain softens the clay, the seed germinates right where it landed, with no digging or watering needed."
+        },
+        "seedSurvival": {
+            "title": "Built To Survive In Any Condition",
+            "description": "A clay seed ball is designed to grow under harsh conditions and increases the growth rate compared to bare seeds.",
+            "features": {
+                "feature1": {
+                    "title": "Bad weather Condition",
+                    "description": "Heat, cold, and heavy rain can dry out or wash away bare seeds. The shell insulates the seed and holds in moisture, and it stays dormant until conditions are right for growth"
+                },
+                "feature2": {
+                    "title": "Animals",
+                    "description": "Birds and rodents often eat exposed seeds. The clay shell hides the seed and makes it harder to find and eat."
+                },
+                "feature3": {
+                    "title": "Insects",
+                    "description": "Ants and other insects carry off or damage unprotected seeds. The hard clay shell acts as a barrier until the seed is ready to sprout."
+                }
+            }
         }
     }
 }

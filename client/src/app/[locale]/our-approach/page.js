@@ -1,12 +1,33 @@
 import { getTranslations } from "next-intl/server"
 import "./ourApproachpage.css"
 import Spotlight from "@/components/spotlight/spotlight";
-import seedBallImage from "@/assets/images/clay-seed-balls.webp"
+import seedBallImage from "@/assets/images/clay-seed-balls.webp";
+import weatherImage from "@/assets/images/cold-weather-2.webp";
+import animalImage from "@/assets/images/wildlife.webp";
+import insectImage from "@/assets/images/insects.webp";
+import SectionHeader from "@/components/sectionHeader/sectionHeader";
+import Card from "@/components/cards/cards";
+
+const seedFeatureKeys = [
+    {
+        key: "feature1",
+        imageSrc: weatherImage
+    },
+    {
+        key: "feature2",
+        imageSrc: animalImage
+    },
+    {
+        key: "feature3",
+        imageSrc: insectImage
+    }
+]
+
 export default async function AboutPage(params) {
     const translate = await getTranslations("OurApproachPage");
     return (
         <main>
-            <section className=" w-full h-[80vh] bg-image text-white flex flex-col justify-center items-center gap-4">
+            <section className=" w-full h-[80vh] bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
                 <h1 className="text-center font-semibold">
                     {translate("hero.title")}
                 </h1>
@@ -14,8 +35,22 @@ export default async function AboutPage(params) {
                     {translate("hero.description")}
                 </p>
             </section>
-            <section className="flex justify-center items-center">
+            <section className="flex justify-center items-center section-padding">
                 <Spotlight title={translate("seedBall.title")} description={translate("seedBall.description")} imageSrc={seedBallImage} />
+            </section>
+            <section className=" flex justify-center bg-(--primary-color-300) section-padding py-[76px] section-padding">
+                <div className="flex flex-col justify-center max-w gap-[76px]">
+                    <SectionHeader title={translate("seedSurvival.title")} description={translate("seedSurvival.description")} />
+                    <ul className="grid md:grid-cols-2 md:grid-cols-3 gap-6 justify-items-center">
+                        {
+                            seedFeatureKeys.map(item => (
+                                <li key={item.key}>
+                                    <Card imageSrc={item.imageSrc} title={translate(`seedSurvival.features.${item.key}.title`)} description={translate(`seedSurvival.features.${item.key}.description`)} />
+                                </li>
+                            ))
+                        }
+                    </ul>
+                </div>
             </section>
         </main>
     )
