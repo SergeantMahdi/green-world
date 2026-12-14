@@ -7,9 +7,9 @@ const imageSize = {
     height: 40,
 }
 
-export default function SocialMediaLinks() {
+export default function SocialMediaLinks({ className = "flex flex-row gap-8" }) {
     return (
-        <div className="flex flex-row sm:flex-row gap-8">
+        <div className={className}>
             <a href="https://instagram.com/sgt.matthew_" target="_blank" rel="noopener noreferrer">
                 <Image src={instagramIcon} width={imageSize.width} height={imageSize.height} alt="Instagram" />
             </a>

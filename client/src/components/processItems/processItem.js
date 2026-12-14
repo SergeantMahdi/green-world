@@ -6,9 +6,9 @@ export default function ProcessItem({ count, title, description, imageSrc }) {
     return (
         <li className="divider">
             <div
-                className="m-auto flex flex-col w-full items-center gap-9 md:justify-evenly md:flex-row">
+                className="flex flex-col w-full items-center gap-9 md:justify-evenly md:flex-row">
                 <div
-                    className="grid grid-cols-[3rem_minmax(2rem,_1fr)] w-full content-center gap-0 sm:gap-4">
+                    className="grid grid-cols-[2rem_minmax(2rem,_1fr)] w-full content-center gap-0 sm:gap-4">
                     <span
                         className=" font-serif text-2xl md:text-4xl">
                         {count}.

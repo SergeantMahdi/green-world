@@ -1,4 +1,3 @@
-import { Link } from "@/libraries/i18n/navigation";
 import { PrimaryButton } from "../buttons/buttons";
 
 export default function ContactSection({ title, description, href, label }) {
