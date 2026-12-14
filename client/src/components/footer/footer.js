@@ -80,10 +80,11 @@ export default async function Footer() {
                         <li className="flex items-center gap-2 ">
                             <Image
                                 draggable={false}
+                                loading="lazy"
                                 className="h-auto"
                                 src={phoneIcon}
                                 width={30}
-                                height={100} alt="" />
+                                alt="" />
                             <Link
                                 className=" sm:hover:text-white transition-colors"
                                 href={"tel:+000000000000"}>
@@ -93,10 +94,11 @@ export default async function Footer() {
                         <li className="flex items-center gap-2">
                             <Image
                                 draggable={false}
+                                loading="lazy"
                                 className="h-auto"
                                 src={mailIcon}
                                 width={30}
-                                height={100} alt="" />
+                                alt="" />
                             <Link
                                 className="sm:hover:text-white transition-colors"
                                 href={"mailto:greenworld@green.com"}>
@@ -106,10 +108,11 @@ export default async function Footer() {
                         <li className="flex items-center gap-2">
                             <Image
                                 draggable={false}
+                                loading="lazy"
                                 className="h-auto"
                                 src={finlandIcon}
                                 width={30}
-                                height={100} alt="" />
+                                alt="" />
                             <address role="region">
                                 {translate("contact.country")}
                             </address>
@@ -118,10 +121,11 @@ export default async function Footer() {
                 </div>
                 <Image
                     draggable={false}
+                    loading="lazy"
                     className="h-auto m-auto md:m-0"
                     src={logoImage}
                     width={226}
-                    height={100} alt="" />
+                    alt="" />
             </div>
             <p className="mt-[76px] text-center p-6">
                 {translate("developer.title")} &quot;
