@@ -1,8 +1,7 @@
-import bgImage from "@/assets/images/our-approach-3.webp"
-import Image from "next/image"
 import { getTranslations } from "next-intl/server"
 import "./ourApproachpage.css"
-
+import Spotlight from "@/components/spotlight/spotlight";
+import seedBallImage from "@/assets/images/clay-seed-balls.webp"
 export default async function AboutPage(params) {
     const translate = await getTranslations("OurApproachPage");
     return (
@@ -14,6 +13,9 @@ export default async function AboutPage(params) {
                 <p className="max-w-[75ch] text-center text-white/75">
                     {translate("hero.description")}
                 </p>
+            </section>
+            <section className="flex justify-center items-center">
+                <Spotlight title={translate("seedBall.title")} description={translate("seedBall.description")} imageSrc={seedBallImage} />
             </section>
         </main>
     )

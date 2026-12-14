@@ -102,6 +102,10 @@
         "hero": {
             "title": "Toimintatapamme",
             "description": "Lue lisää savisiemenpalloista ja niiden eduista tavallisiin siemeniin verrattuna."
+        },
+        "seedBall": {
+            "title": "”Mikä on savisiemenpallo”",
+            "description": "Savisiemenpallo on siemen, joka on kääritty pieneen savesta, kompostista ja kivennäisaineista koostuvaan kuoreen. Kuori suojaa siementä kuumuudelta, kylmyydeltä ja nälkäisiltä eläimiltä sekä turvaa sen ravinteiden saannin. Kun sade pehmittää saven, siemen itää suoraan laskeutumispaikalleen ilman kaivamista tai kastelua."
         }
     }
 }
