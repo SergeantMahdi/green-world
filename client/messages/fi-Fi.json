@@ -97,5 +97,49 @@
             "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
             "button": "Ota yhteyttä"
         }
+    },
+    "OurApproachPage": {
+        "hero": {
+            "title": "Toimintatapamme",
+            "description": "Lue lisää savisiemenpalloista ja niiden eduista tavallisiin siemeniin verrattuna."
+        },
+        "seedBall": {
+            "title": "”Mikä on savisiemenpallo”",
+            "description": "Savisiemenpallo on siemen, joka on kääritty pieneen savesta, kompostista ja kivennäisaineista koostuvaan kuoreen. Kuori suojaa siementä kuumuudelta, kylmyydeltä ja nälkäisiltä eläimiltä sekä turvaa sen ravinteiden saannin. Kun sade pehmittää saven, siemen itää suoraan laskeutumispaikalleen ilman kaivamista tai kastelua."
+        },
+        "seedSurvival": {
+            "title": "Suunniteltu selviytymään kaikissa olosuhteissa",
+            "description": "Savisiemenpallo on suunniteltu kasvamaan ankarissa olosuhteissa, ja se parantaa kasvuprosenttia paljaisiin siemeniin verrattuna.",
+            "features": {
+                "feature1": {
+                    "title": "Huonot sääolosuhteet",
+                    "description": "Kuumuus, kylmyys ja rankkasateet voivat kuivattaa paljaat siemenet tai huuhtoa ne pois. Kuori eristää siemenen ja sitoo kosteutta, jolloin siemen pysyy lepotilassa, kunnes olosuhteet ovat suotuisat kasvulle."
+                },
+                "feature2": {
+                    "title": "Eläimet",
+                    "description": "Linnut ja jyrsijät syövät usein suojaamattomia siemeniä. Savikuori piilottaa siemenen ja tekee sen löytämisestä ja syömisestä vaikeampaa."
+                },
+                "feature3": {
+                    "title": "Hyönteiset",
+                    "description": "Muurahaiset ja muut hyönteiset kuljettavat pois tai vahingoittavat suojaamattomia siemeniä. Kova savikuori toimii suojamuurina, kunnes siemen on valmis itämään."
+                }
+            }
+        },
+        "formulation": {
+            "title": "Räätälöity juuri sinulle",
+            "description": "Jokainen siemenpallo räätälöidään sen kasvupaikan mukaan. Asiantuntijamme tutkivat maaperäsi, ilmaston ja paikallisen villieläimistön ja valitsevat materiaalit sekä niiden suhteet sen mukaisesti. Tuloksena on juuri sinun olosuhteisiisi sopiva siemenpallo, ei kaikille sopiva yleisseos. Joitakin koostumukseen vaikuttavia tekijöitä ovat seuraavat.",
+            "factors": {
+                "factor1": "Auringonvalo ja varjostus",
+                "factor2": "Alkuperäiset kasvilajit",
+                "factor3": "Maaperän tyyppi",
+                "factor4": "Korkeus merenpinnasta",
+                "factor5": "Maaperän ravinteet"
+            }
+        },
+        "contact": {
+            "title": "Keskustele asiantuntijoidemme kanssa",
+            "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
+            "button": "Ota yhteyttä"
+        }
     }
 }

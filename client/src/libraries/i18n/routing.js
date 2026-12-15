@@ -11,7 +11,7 @@ export const routing = defineRouting({
         },
 
         "/our-approach": {
-            "fi-Fi": "/meidan-lähestymistapamme",
+            "fi-Fi": "/meidan-lahestymistapamme",
             "fa-Ir": "/رویکرد-ما",
         },
         "/contact": {

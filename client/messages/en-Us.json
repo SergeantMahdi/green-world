@@ -97,5 +97,49 @@
             "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
             "button": "Get in touch"
         }
+    },
+    "OurApproachPage": {
+        "hero": {
+            "title": "Our Approach",
+            "description": "Know more about clay seed balls and their advantages over ordinary seeds."
+        },
+        "seedBall": {
+            "title": "“What Is a Clay Seed Ball”",
+            "description": "A clay seed ball is a seed wrapped in a small shell of clay, compost, and minerals. The shell protects the seed from heat, cold, and hungry animals, and keeps it supplied with nutrients. When rain softens the clay, the seed germinates right where it landed, with no digging or watering needed."
+        },
+        "seedSurvival": {
+            "title": "Built To Survive In Any Condition",
+            "description": "A clay seed ball is designed to grow under harsh conditions and increases the growth rate compared to bare seeds.",
+            "features": {
+                "feature1": {
+                    "title": "Bad weather Condition",
+                    "description": "Heat, cold, and heavy rain can dry out or wash away bare seeds. The shell insulates the seed and holds in moisture, and it stays dormant until conditions are right for growth"
+                },
+                "feature2": {
+                    "title": "Animals",
+                    "description": "Birds and rodents often eat exposed seeds. The clay shell hides the seed and makes it harder to find and eat."
+                },
+                "feature3": {
+                    "title": "Insects",
+                    "description": "Ants and other insects carry off or damage unprotected seeds. The hard clay shell acts as a barrier until the seed is ready to sprout."
+                }
+            }
+        },
+        "formulation": {
+            "title": "Formulated Exclusively For You",
+            "description": "Every seed ball is formulated for the land it will grow on. Our specialists study your soil, climate, and local wildlife, then choose the materials and their ratio to match. The result is a seed ball built for your conditions, not a one-size-fits-all mix. Some condition that affects formula are as follows.",
+            "factors": {
+                "factor1": "Sun Light And Shades",
+                "factor2": "Native Plant species",
+                "factor3": "Soil Type",
+                "factor4": "Elevation",
+                "factor5": "Soil Nutrients"
+            }
+        },
+        "contact": {
+            "title": "Talk To Our Specialists",
+            "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
+            "button": "Get in touch"
+        }
     }
 }

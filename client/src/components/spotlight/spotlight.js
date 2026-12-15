@@ -1,15 +1,18 @@
 import SectionHeader from "../sectionHeader/sectionHeader";
 import Image from "next/image";
 import { SecondaryButton } from "../buttons/buttons";
-export default function Spotlight({ title, description, href, linkLabel, imageSrc }) {
+export default function Spotlight({ title, description, hasButton = false, href, linkLabel, imageSrc }) {
 
     return (
         <div className="max-w w-full flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="flex flex-col gap-4">
                 <SectionHeader title={title} description={description} />
-                <SecondaryButton href={href}>
-                    {linkLabel}
-                </SecondaryButton>
+                {
+                    (hasButton) &&
+                    <SecondaryButton href={href}>
+                        {linkLabel}
+                    </SecondaryButton>
+                }
             </div>
             <div className="relative image-size md:!w-[464px] md:!h-[356px] rounded-lg overflow-hidden shadow-md">
                 <Image
