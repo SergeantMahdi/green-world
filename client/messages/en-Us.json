@@ -135,6 +135,11 @@
                 "factor4": "Elevation",
                 "factor5": "Soil Nutrients"
             }
+        },
+        "contact": {
+            "title": "Talk To Our Specialists",
+            "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
+            "button": "Get in touch"
         }
     }
 }

@@ -7,6 +7,7 @@ import animalImage from "@/assets/images/wildlife.webp";
 import insectImage from "@/assets/images/insects.webp";
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import Card from "@/components/cards/cards";
+import ContactSection from "@/components/contactSection/contactSection";
 
 const seedFeatureKeys = [
     {
@@ -70,7 +71,7 @@ export default async function AboutPage(params) {
                     </ul>
                 </div>
             </section>
-            <section className="section-padding w-full flex justify-center">
+            <section className="section-padding sm:py-[76px] w-full flex justify-center">
                 <div className="flex flex-col md:flex-row justify-between items-center w-full max-w gap-6">
                     <SectionHeader
                         title={translate("formulation.title")}
@@ -88,6 +89,13 @@ export default async function AboutPage(params) {
                         }
                     </ul>
                 </div>
+            </section>
+            <section className="bg-(--primary-color-300) py-[76px] sm:py-[160px] section-padding ">
+                <ContactSection
+                    title={translate("contact.title")}
+                    description={translate("contact.description")}
+                    label={translate("contact.button")}
+                    href={"/contact"} />
             </section>
         </main>
     )
