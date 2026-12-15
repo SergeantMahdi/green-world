@@ -124,6 +124,17 @@
                     "description": "Ants and other insects carry off or damage unprotected seeds. The hard clay shell acts as a barrier until the seed is ready to sprout."
                 }
             }
+        },
+        "formulation": {
+            "title": "Formulated Exclusively For You",
+            "description": "Every seed ball is formulated for the land it will grow on. Our specialists study your soil, climate, and local wildlife, then choose the materials and their ratio to match. The result is a seed ball built for your conditions, not a one-size-fits-all mix. Some condition that affects formula are as follows.",
+            "factors": {
+                "factor1": "Sun Light And Shades",
+                "factor2": "Native Plant species",
+                "factor3": "Soil Type",
+                "factor4": "Elevation",
+                "factor5": "Soil Nutrients"
+            }
         }
     }
 }

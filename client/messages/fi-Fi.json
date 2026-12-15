@@ -124,6 +124,17 @@
                     "description": "Muurahaiset ja muut hyönteiset kuljettavat pois tai vahingoittavat suojaamattomia siemeniä. Kova savikuori toimii suojamuurina, kunnes siemen on valmis itämään."
                 }
             }
+        },
+        "formulation": {
+            "title": "Räätälöity juuri sinulle",
+            "description": "Jokainen siemenpallo räätälöidään sen kasvupaikan mukaan. Asiantuntijamme tutkivat maaperäsi, ilmaston ja paikallisen villieläimistön ja valitsevat materiaalit sekä niiden suhteet sen mukaisesti. Tuloksena on juuri sinun olosuhteisiisi sopiva siemenpallo, ei kaikille sopiva yleisseos. Joitakin koostumukseen vaikuttavia tekijöitä ovat seuraavat.",
+            "factors": {
+                "factor1": "Auringonvalo ja varjostus",
+                "factor2": "Alkuperäiset kasvilajit",
+                "factor3": "Maaperän tyyppi",
+                "factor4": "Korkeus merenpinnasta",
+                "factor5": "Maaperän ravinteet"
+            }
         }
     }
 }

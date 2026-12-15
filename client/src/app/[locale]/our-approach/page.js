@@ -23,6 +23,24 @@ const seedFeatureKeys = [
     }
 ]
 
+const formulationFactorKeys = [
+    {
+        key: "factor1",
+    },
+    {
+        key: "factor2",
+    },
+    {
+        key: "factor3",
+    },
+    {
+        key: "factor4",
+    },
+    {
+        key: "factor5",
+    },
+]
+
 export default async function AboutPage(params) {
     const translate = await getTranslations("OurApproachPage");
     return (
@@ -46,6 +64,25 @@ export default async function AboutPage(params) {
                             seedFeatureKeys.map(item => (
                                 <li key={item.key}>
                                     <Card imageSrc={item.imageSrc} title={translate(`seedSurvival.features.${item.key}.title`)} description={translate(`seedSurvival.features.${item.key}.description`)} />
+                                </li>
+                            ))
+                        }
+                    </ul>
+                </div>
+            </section>
+            <section className="section-padding w-full flex justify-center">
+                <div className="flex flex-col md:flex-row justify-between items-center w-full max-w gap-6">
+                    <SectionHeader
+                        title={translate("formulation.title")}
+                        description={translate("formulation.description")} />
+
+                    <ul className="flex flex-wrap flex-col sm:flex-row w-full sm:max-w-[500px] gap-1">
+                        {
+                            formulationFactorKeys.map(item => (
+                                <li
+                                    className="bg-(--primary-color-900) w-full flex-1 rounded-lg shadow-md text-center px-9 py-4"
+                                    key={item.key}>
+                                    {translate(`formulation.factors.${item.key}`)}
                                 </li>
                             ))
                         }
