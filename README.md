@@ -7,6 +7,11 @@ This project is based on a real business model and revolves around introducing t
 > [!IMPORTANT]
 > Green World was once a real production website under another name and the owner gave permission to make the website's source code public for learning purposes. The original website is no longer online and all the information on the Green World website has been changed for protecting the owner's privacy.
 
+> [!TIP]
+> AGENTS.md is added for future changes and it's restricted to mentorship and guidance rather than writing or changing existing code.
+> 
+
+
 ## Structure
 
 There'll be 2 separate apps in this project, client and admin. Both will be written with next.js.
