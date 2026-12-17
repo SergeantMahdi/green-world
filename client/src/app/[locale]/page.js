@@ -128,7 +128,7 @@ export default async function Home() {
                 featureKeys.map(item => (
                   <FeatureItem
                     key={item}
-                    text={translate(`feature.drone.${item}`)} />
+                    text={translate(`feature.seedBall.${item}`)} />
                 ))
               }
             </FeatureList>
