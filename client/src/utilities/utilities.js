@@ -3,5 +3,5 @@ export function toStandardLanguage(locale) {
 
     if (langParts.length > 1)
         return langParts[0].toLowerCase();
-    return locale.toLowercase();
+    return locale.toLowerCase();
 }
