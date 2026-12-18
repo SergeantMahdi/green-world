@@ -141,5 +141,11 @@
             "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
             "button": "Ota yhteyttä"
         }
+    },
+    "About": {
+        "hero": {
+            "title": "Yrityksemme ja tiimimme",
+            "description": "Lue lisää tarinastamme, tiimistämme ja Green World perustajasta"
+        }
     }
 }

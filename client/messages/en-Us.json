@@ -141,5 +141,11 @@
             "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
             "button": "Get in touch"
         }
+    },
+    "About": {
+        "hero": {
+            "title": "Our Company and Team",
+            "description": "Know more about our story, team and the founder of Green World"
+        }
     }
 }
