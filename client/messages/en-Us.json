@@ -150,6 +150,10 @@
         "story": {
             "title": "Our Story",
             "description": "Green World is a young reforestation company that was founded in 2024 and built around one idea: bring forests back to land that traditional planting can’t reach. We’re a small team of specialists, so the people who study your land are the same ones who formulate your seed balls and plan your planting."
+        },
+        "mission": {
+            "title": "Our Mission",
+            "description": "Our mission is to make reforestation accessible to every landowner and every landscape. By combining custom clay seed balls with drone delivery, we restore forests faster, at a lower cost, and in places that were once out of reach."
         }
     }
 }

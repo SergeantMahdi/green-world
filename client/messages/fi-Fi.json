@@ -150,6 +150,10 @@
         "story": {
             "title": "Tarinamme",
             "description": "Green World on nuori metsänistutusyritys, joka perustettiin vuonna 2024 yhden ajatuksen ympärille: tuoda metsät takaisin maille, joihin perinteinen istutus ei yllä. Olemme pieni asiantuntijatiimi, joten samat ihmiset, jotka tutkivat maatasi, kehittävät myös siemenpallosi ja suunnittelevat istutuksesi."
+        },
+        "mission": {
+            "title": "Tehtävämme",
+            "description": "Tehtävämme on tehdä metsänistutuksesta kaikkien maanomistajien ja maisemien saavutettavaa. Yhdistämällä räätälöidyt savisiemenpallot droonilevitykseen ennallistamme metsiä nopeammin, edullisemmin ja paikoissa, jotka olivat aiemmin ulottumattomissa."
         }
     }
 }

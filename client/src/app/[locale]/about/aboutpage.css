@@ -3,3 +3,9 @@
     background-size: cover;
     background-position: center;
 }
+
+.mission-bg-image {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../../../assets/images/team-2.webp");
+    background-size: cover;
+    background-position: center;
+}
