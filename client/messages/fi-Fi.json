@@ -146,6 +146,10 @@
         "hero": {
             "title": "Yrityksemme ja tiimimme",
             "description": "Lue lisää tarinastamme, tiimistämme ja Green World perustajasta"
+        },
+        "story": {
+            "title": "Tarinamme",
+            "description": "Green World on nuori metsänistutusyritys, joka perustettiin vuonna 2024 yhden ajatuksen ympärille: tuoda metsät takaisin maille, joihin perinteinen istutus ei yllä. Olemme pieni asiantuntijatiimi, joten samat ihmiset, jotka tutkivat maatasi, kehittävät myös siemenpallosi ja suunnittelevat istutuksesi."
         }
     }
 }

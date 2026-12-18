@@ -1,7 +1,8 @@
 import { getTranslations } from "next-intl/server"
 import "./aboutpage.css"
 import Spotlight from "@/components/spotlight/spotlight";
-
+import companyImage from "@/assets/images/company-3.webp"
+import SectionHeader from "@/components/sectionHeader/sectionHeader";
 export default async function AboutPage() {
     const translate = await getTranslations("About");
 
@@ -15,7 +16,12 @@ export default async function AboutPage() {
                     {translate("hero.description")}
                 </p>
             </section>
-
+            <section className="flex justify-center items-center section-padding">
+                <Spotlight
+                    title={translate("story.title")}
+                    description={translate("story.description")}
+                    imageSrc={companyImage} />
+            </section>
         </main>
     )
 };
