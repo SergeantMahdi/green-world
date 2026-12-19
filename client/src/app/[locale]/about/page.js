@@ -2,7 +2,30 @@ import { getTranslations } from "next-intl/server"
 import "./aboutpage.css"
 import Spotlight from "@/components/spotlight/spotlight";
 import companyImage from "@/assets/images/company-3.webp"
+import samImage from "@/assets/images/people3.webp"
+import sallyImage from "@/assets/images/people2.webp"
+import davidImage from "@/assets/images/people1.webp"
+
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
+import Image from "next/image";
+import ScrollableList from "@/components/cards/scrollableList";
+import SpecialistCard from "@/components/cards/specialistCard";
+
+const specialistsKeys = [
+    {
+        key: "specialist1",
+        image: davidImage
+    },
+    {
+        key: "specialist2",
+        image: sallyImage
+    },
+    {
+        key: "specialist3",
+        image: samImage
+    },
+]
+
 export default async function AboutPage() {
     const translate = await getTranslations("About");
 
@@ -24,6 +47,23 @@ export default async function AboutPage() {
             </section>
             <section className="w-full h-[60vh] mission-bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
                 <SectionHeader title={translate("mission.title")} description={translate("mission.description")} className="text-center" />
+            </section>
+            <section className="section-padding flex justify-center">
+                <div className=" max-w flex w-full flex-col gap-[76px]">
+                    <SectionHeader
+                        title={translate("specialists.title")}
+                        description={translate("specialists.description")} />
+
+                    <ScrollableList>
+                        {specialistsKeys.map(person => (
+                            <SpecialistCard
+                                key={person.key}
+                                title={translate(`specialists.people.${person.key}.name`)}
+                                description={translate(`specialists.people.${person.key}.about`)}
+                                imageSrc={person.image} />
+                        ))}
+                    </ScrollableList>
+                </div>
             </section>
         </main>
     )

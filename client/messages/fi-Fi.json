@@ -154,6 +154,24 @@
         "mission": {
             "title": "Tehtävämme",
             "description": "Tehtävämme on tehdä metsänistutuksesta kaikkien maanomistajien ja maisemien saavutettavaa. Yhdistämällä räätälöidyt savisiemenpallot droonilevitykseen ennallistamme metsiä nopeammin, edullisemmin ja paikoissa, jotka olivat aiemmin ulottumattomissa."
+        },
+        "specialists": {
+            "title": "Tiimimme",
+            "description": "Green World on pieni tiimi, ja se on tarkoituksellista. Jokainen meistä työskentelee suoraan maallasi ensimmäisestä kartoituksesta viimeiseen pudotettuun siemenpalloon, joten tiedät aina, ketkä ovat metsäsi takana.",
+            "people": {
+                "specialist1": {
+                    "name": "David Jones",
+                    "about": "Droonien lentämisen asiantuntija"
+                },
+                "specialist2": {
+                    "name": "Sally Salvador",
+                    "about": "Maaperätutkijamme, joka arvioi maasi maaperän laadun"
+                },
+                "specialist3": {
+                    "name": "Sam Johnson",
+                    "about": "Paikkatietoasiantuntija, joka analysoi satelliittikuvia löytääkseen parhaat istutusalueet"
+                }
+            }
         }
     }
 }

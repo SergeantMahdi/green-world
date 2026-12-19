@@ -154,6 +154,24 @@
         "mission": {
             "title": "Our Mission",
             "description": "Our mission is to make reforestation accessible to every landowner and every landscape. By combining custom clay seed balls with drone delivery, we restore forests faster, at a lower cost, and in places that were once out of reach."
+        },
+        "specialists": {
+            "title": "Our Team",
+            "description": "Green World is a small team, and that’s on purpose. Each of us works directly on your land, from the first survey to the last seed ball dropped, so you always know who is behind your forest.",
+            "people": {
+                "specialist1": {
+                    "name": "David Jones",
+                    "about": "An expert in pilotting drones"
+                },
+                "specialist2": {
+                    "name": "Sally Salvador",
+                    "about": "Our Soil scientist who evaluates the quality of your land's soil"
+                },
+                "specialist3": {
+                    "name": "Sam Johnson",
+                    "about": "The Geospatial Specialist, he analyzes the satelite imagery to pinpoint the best zones for planting"
+                }
+            }
         }
     }
 }
