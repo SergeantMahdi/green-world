@@ -48,13 +48,13 @@ export function NavbarLinkListMobile({ scrolled, setIsMenuOpen, isMenuOpen }) {
                 className="px-(--nav-paddingX-mobile) sm:px-(--nav-paddingX-desktop) w-full bg-(--primary-color-900) flex justify-end py-4">
                 <button
                     onClick={handleCloseMenu}
-                    aria-label="Open menu"
+                    aria-label="Close menu"
                     className="cursor-pointer" >
                     <Image
                         src={closeButtonImage}
                         width={36}
                         height={36}
-                        alt="close button" />
+                        alt="" />
                 </button>
             </div>
 

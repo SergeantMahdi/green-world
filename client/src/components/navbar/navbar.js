@@ -38,8 +38,9 @@ export default function Navbar() {
                     scrolled={scrolled} />
 
                 <button
-                    aria-label="Open menu"
-                    className="nav-sm:hidden cursor-pointer"
+                    aria-label={isMenuOpen ? "Menu is opened" : "Open menu"}
+                    aria-expanded={isMenuOpen}
+                    className="nav-sm:hidden cursor-pointer/"
                     onClick={handleOpenMenu}>
                     <Image
                         src={scrolled ? menuBlackIcon : menuWhiteIcon}
