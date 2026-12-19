@@ -13,6 +13,7 @@ import Image from "next/image";
 import ScrollableList from "@/components/cards/scrollableList";
 import SpecialistCard from "@/components/cards/specialistCard";
 import { lazy } from "react";
+import ContactSection from "@/components/contactSection/contactSection";
 
 const specialistsKeys = [
     {
@@ -82,6 +83,13 @@ export default async function AboutPage() {
                         />
                     </div>
                 </div>
+            </section>
+            <section className="py-[76px] sm:py-[160px] section-padding ">
+                <ContactSection
+                    title={translate("contact.title")}
+                    description={translate("contact.description")}
+                    label={translate("contact.button")}
+                    href={"/contact"} />
             </section>
         </main>
     )

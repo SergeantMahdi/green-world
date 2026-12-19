@@ -176,6 +176,11 @@
         "founder": {
             "title": "Founder",
             "description": "Adam Paula is the founder and CEO of Green World. With humanity increasingly prioritizing technology over the planet, his mission is to restore the balance and make the world a greener place to live."
+        },
+        "contact": {
+            "title": "Talk To Our Specialists",
+            "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
+            "button": "Get in touch"
         }
     }
 }

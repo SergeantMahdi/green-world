@@ -176,6 +176,11 @@
         "founder": {
             "title": "Perustaja",
             "description": "Adam Paula on Green Worldin perustaja ja toimitusjohtaja. Koska ihmiskunta asettaa teknologian yhä useammin planeetan edelle, hänen tehtävänään on palauttaa tasapaino ja tehdä maailmasta vihreämpi paikka elää."
+        },
+        "contact": {
+            "title": "Keskustele asiantuntijoidemme kanssa",
+            "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
+            "button": "Ota yhteyttä"
         }
     }
 }
