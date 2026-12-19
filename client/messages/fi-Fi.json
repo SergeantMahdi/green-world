@@ -141,5 +141,46 @@
             "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
             "button": "Ota yhteyttä"
         }
+    },
+    "About": {
+        "hero": {
+            "title": "Yrityksemme ja tiimimme",
+            "description": "Lue lisää tarinastamme, tiimistämme ja Green World perustajasta"
+        },
+        "story": {
+            "title": "Tarinamme",
+            "description": "Green World on nuori metsänistutusyritys, joka perustettiin vuonna 2024 yhden ajatuksen ympärille: tuoda metsät takaisin maille, joihin perinteinen istutus ei yllä. Olemme pieni asiantuntijatiimi, joten samat ihmiset, jotka tutkivat maatasi, kehittävät myös siemenpallosi ja suunnittelevat istutuksesi."
+        },
+        "mission": {
+            "title": "Tehtävämme",
+            "description": "Tehtävämme on tehdä metsänistutuksesta kaikkien maanomistajien ja maisemien saavutettavaa. Yhdistämällä räätälöidyt savisiemenpallot droonilevitykseen ennallistamme metsiä nopeammin, edullisemmin ja paikoissa, jotka olivat aiemmin ulottumattomissa."
+        },
+        "specialists": {
+            "title": "Tiimimme",
+            "description": "Green World on pieni tiimi, ja se on tarkoituksellista. Jokainen meistä työskentelee suoraan maallasi ensimmäisestä kartoituksesta viimeiseen pudotettuun siemenpalloon, joten tiedät aina, ketkä ovat metsäsi takana.",
+            "people": {
+                "specialist1": {
+                    "name": "David Jones",
+                    "about": "Kokenut lentäjämme, joka lennättää droonia maasi yllä"
+                },
+                "specialist2": {
+                    "name": "Sally Salvador",
+                    "about": "Maaperätutkijamme, joka arvioi maasi maaperän laadun"
+                },
+                "specialist3": {
+                    "name": "Sam Johnson",
+                    "about": "Paikkatietoasiantuntija, joka analysoi satelliittikuvia löytääkseen parhaat istutusalueet"
+                }
+            }
+        },
+        "founder": {
+            "title": "Perustaja",
+            "description": "Adam Paula on Green Worldin perustaja ja toimitusjohtaja. Koska ihmiskunta asettaa teknologian yhä useammin planeetan edelle, hänen tehtävänään on palauttaa tasapaino ja tehdä maailmasta vihreämpi paikka elää."
+        },
+        "contact": {
+            "title": "Keskustele asiantuntijoidemme kanssa",
+            "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
+            "button": "Ota yhteyttä"
+        }
     }
 }
