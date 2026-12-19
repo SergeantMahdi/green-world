@@ -6,13 +6,10 @@ import samImage from "@/assets/images/people3.webp"
 import sallyImage from "@/assets/images/people2.webp"
 import davidImage from "@/assets/images/people1.webp"
 import founderImage from "@/assets/images/founder.webp"
-
-
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import Image from "next/image";
 import ScrollableList from "@/components/cards/scrollableList";
 import SpecialistCard from "@/components/cards/specialistCard";
-import { lazy } from "react";
 import ContactSection from "@/components/contactSection/contactSection";
 
 const specialistsKeys = [
