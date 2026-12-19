@@ -28,7 +28,7 @@ export default function LanguageSelector({ localeName }) {
             const clickedButton = buttonRef.current && buttonRef.current?.contains(event.target);
             const clickedList = listRef.current && listRef.current?.contains(event.target);
             if (!clickedButton && !clickedList) {
-                setIsMenuOpen((prev) => !prev);
+                setIsMenuOpen(false);
             }
         }
 
