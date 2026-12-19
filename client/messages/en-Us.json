@@ -161,7 +161,7 @@
             "people": {
                 "specialist1": {
                     "name": "David Jones",
-                    "about": "An expert in pilotting drones"
+                    "about": "Our experienced pilot and pilot the drone over your land"
                 },
                 "specialist2": {
                     "name": "Sally Salvador",
@@ -172,6 +172,10 @@
                     "about": "The Geospatial Specialist, he analyzes the satelite imagery to pinpoint the best zones for planting"
                 }
             }
+        },
+        "founder": {
+            "title": "Founder",
+            "description": "Adam Paula is the founder and CEO of Green World. With humanity increasingly prioritizing technology over the planet, his mission is to restore the balance and make the world a greener place to live."
         }
     }
 }

@@ -5,11 +5,14 @@ import companyImage from "@/assets/images/company-3.webp"
 import samImage from "@/assets/images/people3.webp"
 import sallyImage from "@/assets/images/people2.webp"
 import davidImage from "@/assets/images/people1.webp"
+import founderImage from "@/assets/images/founder.webp"
+
 
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import Image from "next/image";
 import ScrollableList from "@/components/cards/scrollableList";
 import SpecialistCard from "@/components/cards/specialistCard";
+import { lazy } from "react";
 
 const specialistsKeys = [
     {
@@ -63,6 +66,21 @@ export default async function AboutPage() {
                                 imageSrc={person.image} />
                         ))}
                     </ScrollableList>
+                </div>
+            </section>
+            <section className=" flex justify-center bg-(--primary-color-300) section-padding py-[76px] section-padding">
+                <div className="bg-white px-8 py-10 rounded-lg shadow-lg flex items-center flex-col md:flex-row gap-6">
+                    <SectionHeader title={translate("founder.title")} description={translate("founder.description")} className="max-w-[45ch]" />
+                    <div className="relative image-size w-[464px] h-[464px] rounded-lg overflow-hidden shadow-md">
+                        <Image
+                            src={founderImage}
+                            loading="lazy"
+                            fill
+                            sizes={"(min-width: 60.25rem) 464px, 100vw"}
+                            className="w-auto h-auto object-center object-cover"
+                            alt={translate("founder.title")}
+                        />
+                    </div>
                 </div>
             </section>
         </main>

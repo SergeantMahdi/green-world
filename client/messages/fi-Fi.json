@@ -161,7 +161,7 @@
             "people": {
                 "specialist1": {
                     "name": "David Jones",
-                    "about": "Droonien lentämisen asiantuntija"
+                    "about": "Kokenut lentäjämme, joka lennättää droonia maasi yllä"
                 },
                 "specialist2": {
                     "name": "Sally Salvador",
@@ -172,6 +172,10 @@
                     "about": "Paikkatietoasiantuntija, joka analysoi satelliittikuvia löytääkseen parhaat istutusalueet"
                 }
             }
+        },
+        "founder": {
+            "title": "Perustaja",
+            "description": "Adam Paula on Green Worldin perustaja ja toimitusjohtaja. Koska ihmiskunta asettaa teknologian yhä useammin planeetan edelle, hänen tehtävänään on palauttaa tasapaino ja tehdä maailmasta vihreämpi paikka elää."
         }
     }
 }
