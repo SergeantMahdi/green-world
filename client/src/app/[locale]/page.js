@@ -112,7 +112,7 @@ export default async function Home() {
           <div className="flex flex-col md:flex-row justify-between rounded-xl overflow-hidden shadow-md">
             <FeatureList
               title={translate("feature.drone.title")}
-              bgColor="white">
+              variant="light">
               {
                 featureKeys.map(item => (
                   <FeatureItem
@@ -123,7 +123,7 @@ export default async function Home() {
             </FeatureList>
             <FeatureList
               title={translate("feature.seedBall.title")}
-              bgColor="green">
+              variant="green">
               {
                 featureKeys.map(item => (
                   <FeatureItem
