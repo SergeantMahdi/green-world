@@ -141,9 +141,8 @@ export default async function Home() {
         <Spotlight
           title={translate("team.title")}
           description={translate("team.description")}
-          href={"/about"}
           imageSrc={teamImage}
-          linkLabel={translate("team.button")}
+          action={{ href: "/about", label: translate("team.button") }}
         />
       </section>
 
