@@ -12,6 +12,7 @@ import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import { FeatureList, FeatureItem } from "@/components/feature/feature";
 import Spotlight from "@/components/spotlight/spotlight";
 import ContactSection from "@/components/contactSection/contactSection";
+import PageHero from "@/components/pageHero/pageHero";
 
 
 const steps = [
@@ -48,13 +49,9 @@ export default async function Home() {
     <>
       <section
         className=" section-padding flex flex-col justify-center items-center gap-4 text-white h-screen w-full bg-image">
-        <h1
-          className="text-center font-semibold ">
-          {translate("hero.title")}
-        </h1>
-        <p className="max-w-[75ch] text-center text-white/75">
-          {translate("hero.description")}
-        </p>
+        <PageHero
+          title={translate("hero.title")}
+          description={translate("hero.description")} />
         <div
           dir="ltr"
           className="flex flex-col sm:flex-row w-full sm:w-auto items-center gap-8">

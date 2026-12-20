@@ -11,6 +11,7 @@ import Image from "next/image";
 import ScrollableList from "@/components/cards/scrollableList";
 import SpecialistCard from "@/components/cards/specialistCard";
 import ContactSection from "@/components/contactSection/contactSection";
+import PageHero from "@/components/pageHero/pageHero";
 
 const specialistsKeys = [
     {
@@ -33,12 +34,9 @@ export default async function AboutPage() {
     return (
         <>
             <section className=" w-full h-[80vh] bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
-                <h1 className="text-center font-semibold">
-                    {translate("hero.title")}
-                </h1>
-                <p className="max-w-[75ch] text-center text-white/75">
-                    {translate("hero.description")}
-                </p>
+                <PageHero
+                    title={translate("hero.title")}
+                    description={translate("hero.description")} />
             </section>
             <section className="flex justify-center items-center section-padding">
                 <Spotlight
