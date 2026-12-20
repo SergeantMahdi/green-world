@@ -115,6 +115,10 @@
   }
 }
 
+@utility bg-primary-300 {
+  background-color: var(--primary-color-300);
+}
+
 /*Custom reusable classes*/
 
 .transition-smooth {

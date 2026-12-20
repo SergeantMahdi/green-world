@@ -64,7 +64,7 @@ export default async function AboutPage() {
                     </ScrollableList>
                 </div>
             </section>
-            <section className=" page-section section-padding bg-(--primary-color-300)  py-[76px]">
+            <section className=" page-section section-padding bg-primary-300 py-[76px]">
                 <div className="bg-white px-8 py-10 rounded-lg shadow-lg flex items-center flex-col md:flex-row gap-6">
                     <SectionHeader title={translate("founder.title")} description={translate("founder.description")} className="max-w-[45ch]" />
                     <div className="relative image-size w-[464px] h-[464px] rounded-lg overflow-hidden shadow-md">
