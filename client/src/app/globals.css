@@ -24,7 +24,6 @@
 
   --paddingX-phone: 16px;
   --paddingX-tablet: 36px;
-  --paddingX-desktop: 246px;
 
   /*smallest size of each heading*/
   --h1-size: 2.25rem;
@@ -43,8 +42,7 @@
 
 
 
-  --gap-main-items: 76px;
-  --gap-main: 36px;
+  --gap-main-items: 36px;
 }
 
 /*Tailwind utilities*/
@@ -111,7 +109,6 @@
     --h1-size: 4rem;
     --h2-size: 2.25rem;
     --h3-size: 1.5rem;
-    --gap-main: 76px;
   }
 }
 
