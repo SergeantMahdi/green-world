@@ -10,6 +10,16 @@ import Card from "@/components/cards/cards";
 import ContactSection from "@/components/contactSection/contactSection";
 import PageHero from "@/components/pageHero/pageHero";
 
+export async function generateMetadata({ params }) {
+    const { locale } = await params;
+    const translate = await getTranslations({ locale, namespace: "Metadata" });
+
+    return {
+        title: translate("approach.title"),
+        description: translate("approach.description"),
+    };
+}
+
 const seedFeatureKeys = [
     {
         key: "feature1",

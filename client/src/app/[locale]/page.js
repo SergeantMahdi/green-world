@@ -14,6 +14,15 @@ import Spotlight from "@/components/spotlight/spotlight";
 import ContactSection from "@/components/contactSection/contactSection";
 import PageHero from "@/components/pageHero/pageHero";
 
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  const translate = await getTranslations({ locale, namespace: "Metadata" });
+
+  return {
+    title: translate("home.title"),
+    description: translate("home.description"),
+  };
+}
 
 const steps = [
   {

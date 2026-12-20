@@ -13,6 +13,16 @@ import SpecialistCard from "@/components/cards/specialistCard";
 import ContactSection from "@/components/contactSection/contactSection";
 import PageHero from "@/components/pageHero/pageHero";
 
+export async function generateMetadata({ params }) {
+    const { locale } = await params;
+    const translate = await getTranslations({ locale, namespace: "Metadata" });
+
+    return {
+        title: translate("about.title"),
+        description: translate("about.description"),
+    };
+}
+
 const specialistsKeys = [
     {
         key: "specialist1",

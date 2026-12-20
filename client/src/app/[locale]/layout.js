@@ -1,11 +1,25 @@
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from "@/libraries/i18n/routing";
 import { notFound } from "next/navigation";
 import "@/app/globals.css";
 import { toStandardLanguage } from "@/utilities/utilities";
 import Navbar from "@/components/navbar/navbar";
 import Footer from "@/components/footer/footer";
+
+export async function generateMetadata({ params }) {
+    const { locale } = await params;
+    const translate = await getTranslations({ locale, namespace: "Metadata" });
+
+    return {
+        title: {
+            default: translate("layout.title"),
+            template: "%s",
+        },
+        description: translate("layout.description"),
+    };
+}
+
 
 export function generateStaticParams() {
     return routing.locales.map((locale) => ({ locale }));
