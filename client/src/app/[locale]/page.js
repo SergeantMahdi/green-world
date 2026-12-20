@@ -45,7 +45,7 @@ export default async function Home() {
   const translate = await getTranslations("HomePage");
 
   return (
-    <main>
+    <>
       <section
         className=" section-padding flex flex-col justify-center items-center gap-4 text-white h-screen w-full bg-image">
         <h1
@@ -153,6 +153,6 @@ export default async function Home() {
           href="/contact"
           label={translate("contact.button")} />
       </section>
-    </main>
+    </>
   );
 }

@@ -45,7 +45,7 @@ const formulationFactorKeys = [
 export default async function AboutPage(params) {
     const translate = await getTranslations("OurApproachPage");
     return (
-        <main>
+        <>
             <section className=" w-full h-[80vh] bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
                 <h1 className="text-center font-semibold">
                     {translate("hero.title")}
@@ -97,7 +97,7 @@ export default async function AboutPage(params) {
                     label={translate("contact.button")}
                     href={"/contact"} />
             </section>
-        </main>
+        </>
     )
 
 };
