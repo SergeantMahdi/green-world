@@ -25,10 +25,9 @@ export default function LanguageSelector({ localeName }) {
     const buttonRef = useRef(null);
     useEffect(() => {
         function handleClickOutside(event) {
-            if (buttonRef.current && buttonRef.current.contains(event.target)) {
-                setIsMenuOpen((prev) => !prev);
-            }
-            else if (listRef.current && !listRef.current.contains(event.target)) {
+            const clickedButton = buttonRef.current && buttonRef.current?.contains(event.target);
+            const clickedList = listRef.current && listRef.current?.contains(event.target);
+            if (!clickedButton && !clickedList) {
                 setIsMenuOpen(false);
             }
         }
@@ -41,6 +40,7 @@ export default function LanguageSelector({ localeName }) {
         <li className="transition-[color] transition-smooth cursor-pointer relative">
             <button
                 ref={buttonRef}
+                onClick={handleMenuClick}
                 type="button"
                 className="cursor-pointer"
                 aria-expanded={isMenuOpen}

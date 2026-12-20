@@ -8,6 +8,17 @@ import insectImage from "@/assets/images/insects.webp";
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import Card from "@/components/cards/cards";
 import ContactSection from "@/components/contactSection/contactSection";
+import PageHero from "@/components/pageHero/pageHero";
+
+export async function generateMetadata({ params }) {
+    const { locale } = await params;
+    const translate = await getTranslations({ locale, namespace: "Metadata" });
+
+    return {
+        title: translate("approach.title"),
+        description: translate("approach.description"),
+    };
+}
 
 const seedFeatureKeys = [
     {
@@ -45,20 +56,17 @@ const formulationFactorKeys = [
 export default async function AboutPage(params) {
     const translate = await getTranslations("OurApproachPage");
     return (
-        <main>
-            <section className=" w-full h-[80vh] bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
-                <h1 className="text-center font-semibold">
-                    {translate("hero.title")}
-                </h1>
-                <p className="max-w-[75ch] text-center text-white/75">
-                    {translate("hero.description")}
-                </p>
+        <>
+            <section className="page-section section-padding h-[80vh] hero-background approach-image text-white flex-col items-center gap-4">
+                <PageHero
+                    title={translate("hero.title")}
+                    description={translate("hero.description")} />
             </section>
-            <section className="flex justify-center items-center section-padding">
+            <section className="page-section section-padding items-center">
                 <Spotlight title={translate("seedBall.title")} description={translate("seedBall.description")} imageSrc={seedBallImage} />
             </section>
-            <section className=" flex justify-center bg-(--primary-color-300) section-padding py-[76px] section-padding">
-                <div className="flex flex-col justify-center max-w gap-[76px]">
+            <section className=" page-section section-padding bg-primary-300 py-[76px]">
+                <div className="vertical-gap max-w">
                     <SectionHeader title={translate("seedSurvival.title")} description={translate("seedSurvival.description")} />
                     <ul className="grid md:grid-cols-2 md:grid-cols-3 gap-6 justify-items-center">
                         {
@@ -71,7 +79,7 @@ export default async function AboutPage(params) {
                     </ul>
                 </div>
             </section>
-            <section className="section-padding sm:py-[76px] w-full flex justify-center">
+            <section className="page-section section-padding sm:py-[76px]">
                 <div className="flex flex-col md:flex-row justify-between items-center w-full max-w gap-6">
                     <SectionHeader
                         title={translate("formulation.title")}
@@ -90,14 +98,14 @@ export default async function AboutPage(params) {
                     </ul>
                 </div>
             </section>
-            <section className="bg-(--primary-color-300) py-[76px] sm:py-[160px] section-padding ">
+            <section className="bg-primary-300 py-[76px] sm:py-[160px] section-padding ">
                 <ContactSection
                     title={translate("contact.title")}
                     description={translate("contact.description")}
                     label={translate("contact.button")}
                     href={"/contact"} />
             </section>
-        </main>
+        </>
     )
 
 };

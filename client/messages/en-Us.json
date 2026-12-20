@@ -1,4 +1,26 @@
 {
+    "Metadata": {
+        "layout": {
+            "title": "Green World",
+            "description": "Green World is a small startup based in Finland. and it's plan is to make reforestation cheaper and easier than the traditional one"
+        },
+        "home": {
+            "title": "Home | Green World",
+            "description": "Discover practical, cost-effective reforestation solutions using seed balls and nature-inspired restoration methods."
+        },
+        "about": {
+            "title": "About Us | Green World",
+            "description": "Meet the team and learn how Green World combines local knowledge, research, and practical technology to restore forests."
+        },
+        "approach": {
+            "title": "Our Approach | Green World",
+            "description": "Learn how seed-ball formulation, ecological conditions, and modern deployment methods support resilient reforestation."
+        },
+        "contact": {
+            "title": "Contact Us | Green World",
+            "description": "Contact Green World to discuss reforestation projects, partnerships, or our seed-ball restoration solutions."
+        }
+    },
     "Navbar": {
         "home": "Home",
         "about": "About Us",

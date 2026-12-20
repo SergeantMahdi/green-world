@@ -1,5 +1,3 @@
-.bg-image {
+.home-image {
     background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../../assets/images/adam-vradenburg-_gu7E90QChU-unsplash.webp");
-    background-size: cover;
-    background-position: center;
 }

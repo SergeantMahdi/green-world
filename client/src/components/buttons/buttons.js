@@ -26,6 +26,7 @@ export function ActionButton({ href = "#", icon = true, hover = true, iconColor 
                 icon &&
                 <Image
                     src={iconColor === "white" ? arrowRightWhiteIcon : arrowRightBlackIcon}
+                    loading="eager"
                     width={46}
                     height={46}
                     alt="" />

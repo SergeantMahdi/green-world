@@ -1,9 +1,9 @@
 .divider {
     border-bottom: solid 3px var(--primary-color-700);
-    padding-bottom: var(--gap-items-phone);
+    padding-bottom: var(--gap-main-items);
     list-style: none;
 }
 
 .divider:not(:nth-child(-n+1)) {
-    padding-top: var(--gap-items-phone);
+    padding-top: var(--gap-main-items);
 }

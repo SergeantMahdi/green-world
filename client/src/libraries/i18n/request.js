@@ -3,12 +3,10 @@ import { getRequestConfig } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { routing } from "./routing";
 
-export default getRequestConfig(async ({ locale }) => {
-    if (!locale) {
-        const paramValue = await rootParams.locale();
-        if (hasLocale(routing.locales, paramValue))
-            locale = paramValue;
-    } else {
+export default getRequestConfig(async ({ requestLocale }) => {
+    let locale = await requestLocale;
+
+    if (!hasLocale(routing.locales, locale)) {
         locale = routing.defaultLocale;
     }
 
@@ -17,6 +15,6 @@ export default getRequestConfig(async ({ locale }) => {
 
     return {
         locale,
-        messages: { ...messages }
-    }
-})
+        messages
+    };
+});

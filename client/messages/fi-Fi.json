@@ -1,4 +1,26 @@
 {
+    "Metadata": {
+        "layout": {
+            "title": "Green World",
+            "description": "Green World on pieni suomalainen startup-yritys. Sen tavoitteena on tehdä metsänistutuksesta edullisempaa ja helpompaa kuin perinteinen istutus"
+        },
+        "home": {
+            "title": "Etusivu | Green World",
+            "description": "Tutustu käytännöllisiin ja kustannustehokkaisiin metsänistutusratkaisuihin, joissa hyödynnetään siemenpalloja ja luonnonmukaisia ennallistamismenetelmiä."
+        },
+        "about": {
+            "title": "Tietoa meistä | Green World",
+            "description": "Tapaa tiimimme ja opi, kuinka Green World yhdistää paikallistuntemuksen, tutkimuksen ja käytännöllisen teknologian metsien ennallistamiseksi."
+        },
+        "approach": {
+            "title": "Lähestymistapamme | Green World",
+            "description": "Lue, kuinka siemenpallojen koostumus, ekologiset olosuhteet ja modernit levitysmenetelmät tukevat kestävää metsänistutusta."
+        },
+        "contact": {
+            "title": "Ota yhteyttä | Green World",
+            "description": "Ota yhteyttä Green Worldiin keskustellaksesi metsänistutusprojekteista, kumppanuuksista tai siemenpalloihin perustuvista ennallistamisratkaisuistamme."
+        }
+    },
     "Navbar": {
         "home": "Kotiin",
         "about": "Tietoja meistä",

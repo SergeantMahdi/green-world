@@ -1,18 +1,28 @@
 import { getTranslations } from "next-intl/server";
 import "./homepage.css"
 import teamImage from "@/assets/images/team-work-3.webp"
-import ProcessItem from "@/components/processItems/processItem";
+import ProcessItem from "@/components/process/processItem";
 import examineImage from "@/assets/images/soil-examination.webp"
 import mappingImage from "@/assets/images/map-land.webp"
 import formulatingImage from "@/assets/images/formulating-seed-ball.webp"
 import droneImage from "@/assets/images/disperse-with-drone.webp"
-import ProcessList from "@/components/processItems/processList";
+import ProcessList from "@/components/process/processList";
 import { PrimaryButton, ActionButton } from "@/components/buttons/buttons";
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import { FeatureList, FeatureItem } from "@/components/feature/feature";
 import Spotlight from "@/components/spotlight/spotlight";
 import ContactSection from "@/components/contactSection/contactSection";
+import PageHero from "@/components/pageHero/pageHero";
 
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  const translate = await getTranslations({ locale, namespace: "Metadata" });
+
+  return {
+    title: translate("home.title"),
+    description: translate("home.description"),
+  };
+}
 
 const steps = [
   {
@@ -45,16 +55,12 @@ export default async function Home() {
   const translate = await getTranslations("HomePage");
 
   return (
-    <main>
+    <>
       <section
-        className=" section-padding flex flex-col justify-center items-center gap-4 text-white h-screen w-full bg-image">
-        <h1
-          className="text-center font-semibold ">
-          {translate("hero.title")}
-        </h1>
-        <p className="max-w-[75ch] text-center text-white/75">
-          {translate("hero.description")}
-        </p>
+        className="gap-4 text-white h-screen flex-col items-center page-section section-padding hero-background home-image">
+        <PageHero
+          title={translate("hero.title")}
+          description={translate("hero.description")} />
         <div
           dir="ltr"
           className="flex flex-col sm:flex-row w-full sm:w-auto items-center gap-8">
@@ -75,7 +81,7 @@ export default async function Home() {
       </section>
 
       <section
-        className="flex flex-col w-full justify-center items-center gap-(--gap-items-phone) section-padding ">
+        className=" items-center page-section vertical-gap section-padding ">
         <div className="flex-col md:flex-row w-full flex justify-between max-w ">
           <SectionHeader
             title={translate("process.title")}
@@ -103,8 +109,8 @@ export default async function Home() {
         </ProcessList>
       </section>
 
-      <section className="w-full flex justify-center bg-(--primary-color-300) section-padding py-[76px]">
-        <div className="max-w w-full flex flex-col gap-(--gap-items-phone)">
+      <section className="bg-primary-300 page-section section-padding py-[76px]">
+        <div className="max-w w-full vertical-gap">
           <SectionHeader
             title={translate("feature.title")}
             description={translate("feature.description")} />
@@ -112,7 +118,7 @@ export default async function Home() {
           <div className="flex flex-col md:flex-row justify-between rounded-xl overflow-hidden shadow-md">
             <FeatureList
               title={translate("feature.drone.title")}
-              bgColor="white">
+              variant="light">
               {
                 featureKeys.map(item => (
                   <FeatureItem
@@ -123,7 +129,7 @@ export default async function Home() {
             </FeatureList>
             <FeatureList
               title={translate("feature.seedBall.title")}
-              bgColor="green">
+              variant="green">
               {
                 featureKeys.map(item => (
                   <FeatureItem
@@ -137,23 +143,22 @@ export default async function Home() {
       </section>
 
       <section
-        className="w-full flex justify-center items-center section-padding">
+        className="items-center page-section section-padding">
         <Spotlight
           title={translate("team.title")}
           description={translate("team.description")}
-          href={"/about"}
           imageSrc={teamImage}
-          linkLabel={translate("team.button")}
+          action={{ href: "/about", label: translate("team.button") }}
         />
       </section>
 
-      <section className="bg-(--primary-color-300) py-[76px] sm:py-[160px] section-padding ">
+      <section className="bg-primary-300 py-[76px] sm:py-[160px] section-padding ">
         <ContactSection
           title={translate("contact.title")}
           description={translate("contact.description")}
           href="/contact"
           label={translate("contact.button")} />
       </section>
-    </main>
+    </>
   );
 }

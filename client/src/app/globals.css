@@ -24,7 +24,6 @@
 
   --paddingX-phone: 16px;
   --paddingX-tablet: 36px;
-  --paddingX-desktop: 246px;
 
   /*smallest size of each heading*/
   --h1-size: 2.25rem;
@@ -43,9 +42,7 @@
 
 
 
-  --gap-items-desktop: 160px;
-  --gap-items-phone: 76px;
-  --gap-main: 36px;
+  --gap-main-items: 36px;
 }
 
 /*Tailwind utilities*/
@@ -97,7 +94,7 @@
   main {
     display: flex;
     flex-direction: column;
-    gap: var(--gap-items-phone);
+    gap: var(--gap-main-items);
   }
 
 
@@ -112,8 +109,11 @@
     --h1-size: 4rem;
     --h2-size: 2.25rem;
     --h3-size: 1.5rem;
-    --gap-main: 76px;
   }
+}
+
+@utility bg-primary-300 {
+  background-color: var(--primary-color-300);
 }
 
 /*Custom reusable classes*/
@@ -131,6 +131,14 @@
   @apply max-w-[var(--max-width)];
 }
 
+.page-section {
+  @apply w-full flex justify-center;
+}
+
+.vertical-gap {
+  @apply flex flex-col gap-[var(--gap-main-items)];
+}
+
 .image {
   object-fit: cover;
   object-position: center;
@@ -139,6 +147,11 @@
 .image-size {
   width: var(--image-w-phone);
   height: var(--image-h-phone);
+}
+
+.hero-background {
+  background-size: cover;
+  background-position: center;
 }
 
 @media (min-width: 40rem) {

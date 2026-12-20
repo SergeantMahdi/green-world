@@ -6,14 +6,22 @@ import samImage from "@/assets/images/people3.webp"
 import sallyImage from "@/assets/images/people2.webp"
 import davidImage from "@/assets/images/people1.webp"
 import founderImage from "@/assets/images/founder.webp"
-
-
 import SectionHeader from "@/components/sectionHeader/sectionHeader";
 import Image from "next/image";
 import ScrollableList from "@/components/cards/scrollableList";
 import SpecialistCard from "@/components/cards/specialistCard";
-import { lazy } from "react";
 import ContactSection from "@/components/contactSection/contactSection";
+import PageHero from "@/components/pageHero/pageHero";
+
+export async function generateMetadata({ params }) {
+    const { locale } = await params;
+    const translate = await getTranslations({ locale, namespace: "Metadata" });
+
+    return {
+        title: translate("about.title"),
+        description: translate("about.description"),
+    };
+}
 
 const specialistsKeys = [
     {
@@ -34,26 +42,23 @@ export default async function AboutPage() {
     const translate = await getTranslations("About");
 
     return (
-        <main>
-            <section className=" w-full h-[80vh] bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
-                <h1 className="text-center font-semibold">
-                    {translate("hero.title")}
-                </h1>
-                <p className="max-w-[75ch] text-center text-white/75">
-                    {translate("hero.description")}
-                </p>
+        <>
+            <section className=" h-[80vh] hero-background about-image text-white  page-section section-padding flex-col items-center gap-4">
+                <PageHero
+                    title={translate("hero.title")}
+                    description={translate("hero.description")} />
             </section>
-            <section className="flex justify-center items-center section-padding">
+            <section className="page-section section-padding items-center ">
                 <Spotlight
                     title={translate("story.title")}
                     description={translate("story.description")}
                     imageSrc={companyImage} />
             </section>
-            <section className="w-full h-[60vh] mission-bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
+            <section className=" page-section section-padding h-[60vh] hero-background mission-image text-white flex-col items-center gap-4 ">
                 <SectionHeader title={translate("mission.title")} description={translate("mission.description")} className="text-center" />
             </section>
-            <section className="section-padding flex justify-center">
-                <div className=" max-w flex w-full flex-col gap-[76px]">
+            <section className="section-padding page-section">
+                <div className=" max-w w-full vertical-gap">
                     <SectionHeader
                         title={translate("specialists.title")}
                         description={translate("specialists.description")} />
@@ -69,10 +74,10 @@ export default async function AboutPage() {
                     </ScrollableList>
                 </div>
             </section>
-            <section className=" flex justify-center bg-(--primary-color-300) section-padding py-[76px] section-padding">
+            <section className=" page-section section-padding bg-primary-300 py-[76px]">
                 <div className="bg-white px-8 py-10 rounded-lg shadow-lg flex items-center flex-col md:flex-row gap-6">
                     <SectionHeader title={translate("founder.title")} description={translate("founder.description")} className="max-w-[45ch]" />
-                    <div className="relative image-size w-[464px] h-[464px] rounded-lg overflow-hidden shadow-md">
+                    <div className="relative image-size w-[464px] !h-[326px] rounded-lg overflow-hidden shadow-md">
                         <Image
                             src={founderImage}
                             loading="lazy"
@@ -91,6 +96,6 @@ export default async function AboutPage() {
                     label={translate("contact.button")}
                     href={"/contact"} />
             </section>
-        </main>
+        </>
     )
 };
