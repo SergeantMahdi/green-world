@@ -1,64 +1,183 @@
-# Client Website
+# Green World
 
-This website is mostly for land owners and I made the architectural decision and wrote the content based on this key factor to gain the clients' trust and attract them to work with us.
+Green World is a multilingual reforestation website built with Next.js. It presents the company's mission, reforestation approach, team, process, and contact information.
 
-There are 4 pages in this website, `Home page` contains general information about the job. for instance the process of our work, the benefit of using this method and a brief introduction of the team that leads the client to `About page`; This page is about the company's background, its mission and introducing the specialists and founder of the company.
+## Features
 
-> [!NOTE]
-> To protect my client's privacy I used unreal names and images for the specialists' and the owner's section. 
+- English, Persian and Finnish localization
+- Responsive desktop and mobile navigation
+- Localized homepage, About, Our Approach, Contact, loading, and not-found experiences
+- Server-rendered pages with the Next.js App Router
+- Tailwind CSS 4 with shared global utilities
+- Optimized images through `next/image`
+- Reusable page sections and UI components
 
-then we have `Our approach page` which goes into detail of what a clay seed ball is and ho they work. in the home page it just gave a brief explanation of their benefits so clients definitely need more context about that.
+## Tech Stack
 
-And the last one is `Contact us page` which has a form that allow clients to fill in their information about themselves and the land they have so our specialists can call them as soon as possible.
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- next-intl
+- Next.js App Router
+- Next Image
 
-## Stacks
-| Stack       |                                    |
-| ----------- | ---------------------------------- |
-| JS          | as the main language               |
-| Tailwindcss | for styling                        |
-| Next-intl   | for multi language pages and paths |
+## Getting Started
 
+### Requirements
 
-## Structure
+- Node.js 24 or newer
+- npm
 
-```
-.
-├── messages
-├── public
-├── src/
-│   ├── app/
-│   │   ├── [locale]/
-│   │   └── globals.css
-│   ├── components
-│   ├── assets
-│   ├── libraries
-│   ├── utilities
-│   ├── hooks
-│   └── porxy.js
-├── eslint.config.mjs
-├── jsonconfig.json
-├── packages.json
-└── README.md
+### Installation
 
+From the `client` directory:
+
+```bash
+npm install
 ```
 
-`messages`: this directory contains json files for every language we used in the website.
+### Development
 
-`public`: includes generated favicons.
+```bash
+npm run dev
+```
 
-`src/app/[locale]/`: because of using Next-intel [locale] will be the entry point of our application.
+Open [http://localhost:3000](http://localhost:3000).
 
-`components`: is for all of the reusable components and each component has its own directory.
+### Production
 
-> [!NOTE]
-> every component that uses custom css class has a css file inside its folder
+```bash
+npm run build
+npm run start
+```
 
-`hooks`: is for client-side hooks.
+## Project Structure
 
-`assets`: contains all images, icons and logo variants.
+```text
+green-world/
+├── README.md
+├── client/
+│   ├── public/
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── [locale]/       # Localized routes and layouts
+│   │   │   └── globals.css     # Global styles and Tailwind utilities
+│   │   ├── assets/
+|   |   |   ├── icons/
+|   |   |   ├── logoVariants/
+│   │   │   └── images/
+│   │   ├── components/         # Shared UI components
+│   │   ├── hooks/
+│   │   ├── libraries/
+│   │   │   └── i18n/           # Routing and translation configuration
+│   │   └── utilities/
+│   ├── messages/               # Translation JSON files
+│   ├── next.config.mjs
+│   └── package.json
+```
 
-`libraries`: all external package configurations and setups will be here.
+## Localization
 
-`utilities`: helpers goes inside this folder.
+Supported locales and routing are configured in:
 
-`proxy.js`: is for next-intl and it needs to be there to work properly.
+```text
+src/libraries/i18n/routing.js
+src/libraries/i18n/request.js
+```
+
+Translations are stored in:
+
+```text
+messages/en-Us.json
+messages/fa-Ir.json
+messages/fi-Fi.json
+```
+
+Localized routes use the locale as a URL prefix:
+
+- `/en-Us`
+- `/fa-Ir`
+- `/fi-Fi`
+- `/en-Us/about`
+- `/fa-Ir/about`
+- `/fi-Fi/about`
+- `/en-Us/our-approach`
+- `/fa-Ir/our-approach`
+- `/fi-Fi/our-approach`
+- `/en-Us/contact`
+- `/fa-Ir/contact`
+- `/fi-Fi/contact`
+
+Server components can retrieve translations with:
+
+```jsx
+const translate = await getTranslations("HomePage");
+```
+
+When adding a localized page or message, add the corresponding key to every supported locale JSON file.
+
+## Metadata
+
+Translated page metadata is generated in server layouts or page components.
+
+Metadata JSON should be grouped by route, for example:
+
+```json
+{
+  "Metadata": {
+    "home": {
+      "title": "Home | Green World",
+      "description": "Discover Green World's reforestation approach."
+    },
+    "about": {
+      "title": "About Us | Green World",
+      "description": "Learn about the Green World team and mission."
+    }
+  }
+}
+```
+
+Loading screens should inherit their route metadata. The not-found page can have its own localized metadata generated by a server component.
+
+## Styling
+
+Global styles and reusable CSS utilities are defined in:
+
+```text
+src/app/globals.css
+```
+
+Shared utilities include:
+
+- `.section-padding`
+- `.page-section`
+- `.vertical-gap`
+- `.image`
+- `.image-size`
+- `.hero-background`
+- `.max-w`
+- `transition-smooth`
+
+Page-specific hero images are kept in their corresponding page CSS files.
+
+## Scripts
+
+```bash
+npm run dev
+npm run build
+npm run start
+npm run lint
+```
+
+## Contributing
+
+1. Create a feature branch.
+2. Keep component names and folder structure consistent with the existing project.
+3. Reuse shared components and global utilities when possible.
+4. Add translations for every supported locale.
+5. Run lint and production build checks before opening a pull request.
+
+```bash
+npm run lint
+npm run build
+```
