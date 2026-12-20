@@ -48,7 +48,7 @@ export default async function AboutPage() {
                 <SectionHeader title={translate("mission.title")} description={translate("mission.description")} className="text-center" />
             </section>
             <section className="section-padding page-section">
-                <div className=" max-w flex w-full flex-col gap-[76px]">
+                <div className=" max-w w-full vertical-gap">
                     <SectionHeader
                         title={translate("specialists.title")}
                         description={translate("specialists.description")} />

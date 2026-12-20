@@ -43,8 +43,7 @@
 
 
 
-  --gap-items-desktop: 160px;
-  --gap-items-phone: 76px;
+  --gap-main-items: 76px;
   --gap-main: 36px;
 }
 
@@ -97,7 +96,7 @@
   main {
     display: flex;
     flex-direction: column;
-    gap: var(--gap-items-phone);
+    gap: var(--gap-main-items);
   }
 
 
@@ -133,6 +132,10 @@
 
 .page-section {
   @apply w-full flex justify-center;
+}
+
+.vertical-gap {
+  @apply flex flex-col gap-[var(--gap-main-items)];
 }
 
 .image {

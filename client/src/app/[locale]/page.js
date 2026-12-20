@@ -72,7 +72,7 @@ export default async function Home() {
       </section>
 
       <section
-        className="flex-col items-center gap-(--gap-items-phone) page-section section-padding ">
+        className=" items-center page-section vertical-gap section-padding ">
         <div className="flex-col md:flex-row w-full flex justify-between max-w ">
           <SectionHeader
             title={translate("process.title")}
@@ -101,7 +101,7 @@ export default async function Home() {
       </section>
 
       <section className="bg-(--primary-color-300) page-section section-padding py-[76px]">
-        <div className="max-w w-full flex flex-col gap-(--gap-items-phone)">
+        <div className="max-w w-full vertical-gap">
           <SectionHeader
             title={translate("feature.title")}
             description={translate("feature.description")} />
