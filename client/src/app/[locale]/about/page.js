@@ -33,7 +33,7 @@ export default async function AboutPage() {
 
     return (
         <>
-            <section className=" w-full h-[80vh] bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
+            <section className=" w-full h-[80vh] hero-background about-image text-white flex flex-col justify-center items-center gap-4 section-padding">
                 <PageHero
                     title={translate("hero.title")}
                     description={translate("hero.description")} />
@@ -44,7 +44,7 @@ export default async function AboutPage() {
                     description={translate("story.description")}
                     imageSrc={companyImage} />
             </section>
-            <section className="w-full h-[60vh] mission-bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
+            <section className="w-full h-[60vh] hero-background mission-image text-white flex flex-col justify-center items-center gap-4 section-padding">
                 <SectionHeader title={translate("mission.title")} description={translate("mission.description")} className="text-center" />
             </section>
             <section className="section-padding flex justify-center">

@@ -47,7 +47,7 @@ export default async function AboutPage(params) {
     const translate = await getTranslations("OurApproachPage");
     return (
         <>
-            <section className=" w-full h-[80vh] bg-image text-white flex flex-col justify-center items-center gap-4 section-padding">
+            <section className=" w-full h-[80vh] hero-background approach-image text-white flex flex-col justify-center items-center gap-4 section-padding">
                 <PageHero
                     title={translate("hero.title")}
                     description={translate("hero.description")} />

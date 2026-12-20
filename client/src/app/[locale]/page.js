@@ -48,7 +48,7 @@ export default async function Home() {
   return (
     <>
       <section
-        className=" section-padding flex flex-col justify-center items-center gap-4 text-white h-screen w-full bg-image">
+        className=" section-padding hero-background home-image flex flex-col justify-center items-center gap-4 text-white h-screen w-full">
         <PageHero
           title={translate("hero.title")}
           description={translate("hero.description")} />

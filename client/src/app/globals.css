@@ -141,6 +141,11 @@
   height: var(--image-h-phone);
 }
 
+.hero-background {
+  background-size: cover;
+  background-position: center;
+}
+
 @media (min-width: 40rem) {
   .image-size {
     width: var(--image-w-tablet);
