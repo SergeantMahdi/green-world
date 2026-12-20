@@ -131,6 +131,10 @@
   @apply max-w-[var(--max-width)];
 }
 
+.page-section {
+  @apply w-full flex justify-center;
+}
+
 .image {
   object-fit: cover;
   object-position: center;

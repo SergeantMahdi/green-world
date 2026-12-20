@@ -47,15 +47,15 @@ export default async function AboutPage(params) {
     const translate = await getTranslations("OurApproachPage");
     return (
         <>
-            <section className=" w-full h-[80vh] hero-background approach-image text-white flex flex-col justify-center items-center gap-4 section-padding">
+            <section className="page-section section-padding h-[80vh] hero-background approach-image text-white flex-col items-center gap-4">
                 <PageHero
                     title={translate("hero.title")}
                     description={translate("hero.description")} />
             </section>
-            <section className="flex justify-center items-center section-padding">
+            <section className="page-section section-padding items-center">
                 <Spotlight title={translate("seedBall.title")} description={translate("seedBall.description")} imageSrc={seedBallImage} />
             </section>
-            <section className=" flex justify-center bg-(--primary-color-300) section-padding py-[76px] section-padding">
+            <section className=" page-section section-padding bg-(--primary-color-300) py-[76px]">
                 <div className="flex flex-col justify-center max-w gap-[76px]">
                     <SectionHeader title={translate("seedSurvival.title")} description={translate("seedSurvival.description")} />
                     <ul className="grid md:grid-cols-2 md:grid-cols-3 gap-6 justify-items-center">
@@ -69,7 +69,7 @@ export default async function AboutPage(params) {
                     </ul>
                 </div>
             </section>
-            <section className="section-padding sm:py-[76px] w-full flex justify-center">
+            <section className="page-section section-padding sm:py-[76px]">
                 <div className="flex flex-col md:flex-row justify-between items-center w-full max-w gap-6">
                     <SectionHeader
                         title={translate("formulation.title")}

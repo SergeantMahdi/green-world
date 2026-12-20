@@ -33,21 +33,21 @@ export default async function AboutPage() {
 
     return (
         <>
-            <section className=" w-full h-[80vh] hero-background about-image text-white flex flex-col justify-center items-center gap-4 section-padding">
+            <section className=" h-[80vh] hero-background about-image text-white  page-section section-padding flex-col items-center gap-4">
                 <PageHero
                     title={translate("hero.title")}
                     description={translate("hero.description")} />
             </section>
-            <section className="flex justify-center items-center section-padding">
+            <section className="page-section section-padding items-center ">
                 <Spotlight
                     title={translate("story.title")}
                     description={translate("story.description")}
                     imageSrc={companyImage} />
             </section>
-            <section className="w-full h-[60vh] hero-background mission-image text-white flex flex-col justify-center items-center gap-4 section-padding">
+            <section className=" page-section section-padding h-[60vh] hero-background mission-image text-white flex-col items-center gap-4 ">
                 <SectionHeader title={translate("mission.title")} description={translate("mission.description")} className="text-center" />
             </section>
-            <section className="section-padding flex justify-center">
+            <section className="section-padding page-section">
                 <div className=" max-w flex w-full flex-col gap-[76px]">
                     <SectionHeader
                         title={translate("specialists.title")}
@@ -64,7 +64,7 @@ export default async function AboutPage() {
                     </ScrollableList>
                 </div>
             </section>
-            <section className=" flex justify-center bg-(--primary-color-300) section-padding py-[76px] section-padding">
+            <section className=" page-section section-padding bg-(--primary-color-300)  py-[76px]">
                 <div className="bg-white px-8 py-10 rounded-lg shadow-lg flex items-center flex-col md:flex-row gap-6">
                     <SectionHeader title={translate("founder.title")} description={translate("founder.description")} className="max-w-[45ch]" />
                     <div className="relative image-size w-[464px] h-[464px] rounded-lg overflow-hidden shadow-md">

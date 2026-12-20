@@ -48,7 +48,7 @@ export default async function Home() {
   return (
     <>
       <section
-        className=" section-padding hero-background home-image flex flex-col justify-center items-center gap-4 text-white h-screen w-full">
+        className="gap-4 text-white h-screen flex-col items-center page-section section-padding hero-background home-image">
         <PageHero
           title={translate("hero.title")}
           description={translate("hero.description")} />
@@ -72,7 +72,7 @@ export default async function Home() {
       </section>
 
       <section
-        className="flex flex-col w-full justify-center items-center gap-(--gap-items-phone) section-padding ">
+        className="flex-col items-center gap-(--gap-items-phone) page-section section-padding ">
         <div className="flex-col md:flex-row w-full flex justify-between max-w ">
           <SectionHeader
             title={translate("process.title")}
@@ -100,7 +100,7 @@ export default async function Home() {
         </ProcessList>
       </section>
 
-      <section className="w-full flex justify-center bg-(--primary-color-300) section-padding py-[76px]">
+      <section className="bg-(--primary-color-300) page-section section-padding py-[76px]">
         <div className="max-w w-full flex flex-col gap-(--gap-items-phone)">
           <SectionHeader
             title={translate("feature.title")}
@@ -134,7 +134,7 @@ export default async function Home() {
       </section>
 
       <section
-        className="w-full flex justify-center items-center section-padding">
+        className="items-center page-section section-padding">
         <Spotlight
           title={translate("team.title")}
           description={translate("team.description")}
