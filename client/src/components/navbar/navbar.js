@@ -47,7 +47,7 @@ export default function Navbar() {
                     className="nav-sm:hidden cursor-pointer/"
                     onClick={handleOpenMenu}>
                     <Image
-                        src={scrolled ? menuBlackIcon : menuWhiteIcon}
+                        src={changeStyle ? menuBlackIcon : menuWhiteIcon}
                         width={36}
                         height={36}
                         alt="Open menu" />
