@@ -116,6 +116,34 @@
   background-color: var(--primary-color-300);
 }
 
+@utility bg-primary-900 {
+  background-color: var(--primary-color-900);
+}
+
+@utility text-gray {
+  color: var(--gray-color);
+}
+
+@utility border-gray {
+  border-color: var(--gray-color);
+}
+
+@utility text-danger-900 {
+  color: var(--danger-color-900);
+}
+
+@utility text-danger-800 {
+  color: var(--danger-color-800);
+}
+
+@utility bg-danger-900 {
+  background-color: var(--danger-color-900);
+}
+
+@utility bg-danger-800 {
+  background-color: var(--danger-color-800);
+}
+
 /*Custom reusable classes*/
 
 .transition-smooth {

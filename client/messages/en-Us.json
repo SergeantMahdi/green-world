@@ -204,5 +204,53 @@
             "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
             "button": "Get in touch"
         }
+    },
+    "Contact": {
+        "title": "Let’s Talk About Your Land",
+        "description": "Tell us about your land, even if it’s steep, remote, or hard to reach. We’re a team of three, so you’ll talk directly with the specialists who would study your site and plan your planting. Send us a message, and we’ll get back to you with next steps.",
+        "inputs": {
+            "optional": "Optional",
+            "name": {
+                "label": "Full name",
+                "placeholder": "Example: Emma Bolton"
+            },
+            "email": {
+                "label": "Email Address",
+                "placeholder": "Example: example@gmail.com"
+            },
+            "phone": {
+                "label": "Phone Number",
+                "placeholder": "Example: 234 999 4567",
+                "notFound": "Not Found"
+            },
+            "landSize": {
+                "label": "Approximate land size",
+                "options": {
+                    "option1": "More than an acre/hectare",
+                    "option2": "Less than an acre/hectare"
+                }
+            },
+            "landType": {
+                "label": "Land type",
+                "options": {
+                    "option1": "Farmland",
+                    "option2": "Hillside",
+                    "option3": "Burned area",
+                    "option4": "Other"
+                }
+            },
+            "country": {
+                "label": "Country",
+                "placeholder": "Example: United States"
+            },
+            "about": {
+                "label": "Tell us about the project",
+                "placeholder": "Describe what you want to do"
+            }
+        },
+        "button": {
+            "submit": "Submit",
+            "pending": "Submitting..."
+        }
     }
 }

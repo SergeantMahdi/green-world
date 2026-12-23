@@ -204,5 +204,53 @@
             "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
             "button": "Ota yhteyttä"
         }
+    },
+    "Contact": {
+        "title": "Keskustellaan maastasi",
+        "description": "Kerro meille maastasi, vaikka se olisi jyrkkää, syrjäistä tai vaikeapääsyistä. Olemme kolmen hengen tiimi, joten pääset puhumaan suoraan niiden asiantuntijoiden kanssa, jotka tutkivat alueesi ja suunnittelevat istutuksesi. Lähetä meille viesti, niin palaamme sinulle seuraavien vaiheiden merkeissä.",
+        "inputs": {
+            "optional": "Valinnainen",
+            "name": {
+                "label": "Koko nimi",
+                "placeholder": "Esimerkki: Emma Bolton"
+            },
+            "email": {
+                "label": "Sähköpostiosoite",
+                "placeholder": "Esimerkki: example@gmail.com"
+            },
+            "phone": {
+                "label": "Puhelinnumero",
+                "placeholder": "Esimerkki: 234 999 4567",
+                "notFound": "Ei löytynyt"
+            },
+            "landSize": {
+                "label": "Alueen arvioitu koko",
+                "options": {
+                    "option1": "Yli hehtaari",
+                    "option2": "Alle hehtaari"
+                }
+            },
+            "landType": {
+                "label": "Maastotyyppi",
+                "options": {
+                    "option1": "Viljelysmaa",
+                    "option2": "Rinne",
+                    "option3": "Palon runtelema alue",
+                    "option4": "Muu"
+                }
+            },
+            "country": {
+                "label": "Maa",
+                "placeholder": "Esimerkki: Yhdysvallat"
+            },
+            "about": {
+                "label": "Kerro meille projektista",
+                "placeholder": "Kuvaile, mitä haluat tehdä"
+            }
+        },
+        "button": {
+            "submit": "Lähetä",
+            "pending": "Lähetetään..."
+        }
     }
 }
