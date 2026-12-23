@@ -1,6 +1,6 @@
 "use client"
 
-import { Link } from "@/libraries/i18n/navigation";
+import { Link, usePathname } from "@/libraries/i18n/navigation";
 import useScroll from "@/hooks/useScroll";
 import NavbarLinkList, { NavbarLinkListMobile } from "./navbarLists";
 import Image from "next/image";
@@ -14,19 +14,23 @@ import { useState } from "react";
 
 export default function Navbar() {
     const scrolled = useScroll();
+    const pathname = usePathname();
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     function handleOpenMenu() {
         setIsMenuOpen((prev) => !prev);
     }
+
+    const changeStyle = scrolled || pathname === "/contact";
+
     return (
         <header
             dir="ltr"
-            className={`z-1000 fixed w-full  transition-colors border-b-1 transition-smooth ${scrolled ? "bg-(--background-color) text-black border-(--gray-color)" : " border-transparent text-white"}`}>
+            className={`z-1000 fixed w-full  transition-colors border-b-1 transition-smooth ${changeStyle ? "bg-(--background-color) text-black border-(--gray-color)" : " border-transparent text-white"}`}>
             <nav
                 className="flex py-1 justify-between px-(--nav-paddingX-mobile) sm:px-(--nav-paddingX-desktop)">
                 <Link href="/">
                     <Image
-                        src={scrolled ? originalLogo : whiteLogo}
+                        src={changeStyle ? originalLogo : whiteLogo}
                         priority={true}
                         width={64}
                         height={64}
@@ -43,7 +47,7 @@ export default function Navbar() {
                     className="nav-sm:hidden cursor-pointer/"
                     onClick={handleOpenMenu}>
                     <Image
-                        src={scrolled ? menuBlackIcon : menuWhiteIcon}
+                        src={changeStyle ? menuBlackIcon : menuWhiteIcon}
                         width={36}
                         height={36}
                         alt="Open menu" />
