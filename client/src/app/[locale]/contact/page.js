@@ -23,16 +23,33 @@ export async function generateMetadata({ params }) {
 export default async function ContactPage() {
     const translate = await getTranslations("Contact");
     const landSizeOptions = [
-        translate("inputs.landSize.options.option1"),
-        translate("inputs.landSize.options.option2")
+        {
+            key: "large",
+            label: translate("inputs.landSize.options.option1")
+
+        },
+        {
+            key: "small",
+            label: translate("inputs.landSize.options.option2")
+
+        },
     ]
 
     const landTypeOptions = [
-        translate("inputs.landType.options.option1"),
-        translate("inputs.landType.options.option2"),
-        translate("inputs.landType.options.option3"),
-        translate("inputs.landType.options.option4"),
-
+        {
+            key: "farmland",
+            label: translate("inputs.landType.options.option1"),
+        },
+        {
+            key: "hillside",
+            label: translate("inputs.landType.options.option2"),
+        }, {
+            key: "burnedArea",
+            label: translate("inputs.landType.options.option3"),
+        }, {
+            key: "other",
+            label: translate("inputs.landType.options.option4"),
+        },
     ]
     return (
         <section className="section-padding  w-full flex justify-center items-center my-40">

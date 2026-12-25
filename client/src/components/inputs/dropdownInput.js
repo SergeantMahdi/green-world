@@ -44,11 +44,11 @@ export default function DropdownInput({ name, options = [], label, error = null,
                     type="hidden"
                     name={name}
                     id={name}
-                    value={selectedOption} />
+                    value={selectedOption.key} />
                 <div
                     className="flex justify-between "
                     onClick={handleMenuClick}>
-                    {selectedOption}
+                    {selectedOption.label}
                     <Image
                         src={dropdownIcon}
                         width={20}
@@ -64,10 +64,10 @@ export default function DropdownInput({ name, options = [], label, error = null,
                                 if (item !== selectedOption)
                                     return (
                                         <li
-                                            key={item}
+                                            key={item.key}
                                             onClick={() => handleOptionSelection(item)}
                                             className="cursor-pointer md:hover:bg-primary-300 p-1 rounded-md">
-                                            {item}
+                                            {item.label}
                                         </li>
                                     )
                             })}
