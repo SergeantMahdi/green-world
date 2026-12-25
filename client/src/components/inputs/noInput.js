@@ -60,11 +60,16 @@ export function NOInput({ name, label, placeholder = "", error = null, notFoundE
 
     return (
         <div className="flex flex-col gap-1">
-            <label
-                className="font-semibold"
-                htmlFor={name}>
-                {label}
-            </label>
+            <div className="flex justify-between">
+                <label
+                    className="font-semibold"
+                    htmlFor={name}>
+                    {label}
+                </label>
+                <span className="text-gray">
+                    (Optional)
+                </span>
+            </div>
             <div
                 ref={countryListRef}
                 className={`bg-white flex relative rounded-lg  border-2 border-gray focus-within:border-green-500 ${error ? "border-red-600" : ""}`}>
