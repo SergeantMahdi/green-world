@@ -85,11 +85,11 @@ export default async function Footer() {
                                 src={phoneIcon}
                                 width={30}
                                 alt="" />
-                            <Link
+                            <a
                                 className=" sm:hover:text-white transition-colors"
                                 href={"tel:+000000000000"}>
                                 +358 88 289 2341
-                            </Link>
+                            </a>
                         </li>
                         <li className="flex items-center gap-2">
                             <Image
@@ -99,11 +99,11 @@ export default async function Footer() {
                                 src={mailIcon}
                                 width={30}
                                 alt="" />
-                            <Link
+                            <a
                                 className="sm:hover:text-white transition-colors"
                                 href={"mailto:greenworld@green.com"}>
                                 greenworld@green.com
-                            </Link>
+                            </a>
                         </li>
                         <li className="flex items-center gap-2">
                             <Image
