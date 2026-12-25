@@ -6,6 +6,7 @@ import Image from "next/image";
 import formImage from "@/assets/images/form-2.webp"
 import DropdownInput from "@/components/inputs/dropdownInput";
 import SubmitButton from "@/components/inputs/buttons";
+import SocialMediaLinks from "@/components/socialMediaLinks/socialMediaLinks";
 
 export async function generateMetadata({ params }) {
     const { locale } = await params;
@@ -35,6 +36,8 @@ export default async function ContactPage() {
     ]
     return (
         <section className="section-padding  w-full flex justify-center items-center my-40">
+            <SocialMediaLinks
+                className="sticky md:min-2xl:fixed top-1/2 right-0 md:flex flex-col gap-3 px-4 hidden" />
             <div className="max-w w-full vertical-gap">
 
                 <SectionHeader
