@@ -24,12 +24,12 @@ export default async function ContactPage() {
     const translate = await getTranslations("Contact");
     const landSizeOptions = [
         {
-            key: "large",
+            key: "Large",
             label: translate("inputs.landSize.options.option1")
 
         },
         {
-            key: "small",
+            key: "Small",
             label: translate("inputs.landSize.options.option2")
 
         },
@@ -37,17 +37,17 @@ export default async function ContactPage() {
 
     const landTypeOptions = [
         {
-            key: "farmland",
+            key: "Farmland",
             label: translate("inputs.landType.options.option1"),
         },
         {
-            key: "hillside",
+            key: "Hillside",
             label: translate("inputs.landType.options.option2"),
         }, {
-            key: "burnedArea",
+            key: "Burned area",
             label: translate("inputs.landType.options.option3"),
         }, {
-            key: "other",
+            key: "Other",
             label: translate("inputs.landType.options.option4"),
         },
     ]
