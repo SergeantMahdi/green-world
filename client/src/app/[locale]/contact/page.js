@@ -7,6 +7,16 @@ import formImage from "@/assets/images/form-2.webp"
 import DropdownInput from "@/components/inputs/dropdownInput";
 import SubmitButton from "@/components/inputs/buttons";
 
+export async function generateMetadata({ params }) {
+    const { locale } = await params;
+    const translate = await getTranslations({ locale, namespace: "Metadata" });
+
+    return {
+        title: translate("contact.title"),
+        description: translate("contact.description"),
+    };
+
+}
 
 
 export default async function ContactPage() {
