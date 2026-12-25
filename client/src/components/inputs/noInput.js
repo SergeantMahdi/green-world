@@ -5,7 +5,7 @@ import Image from "next/image";
 import countries from "./countries";
 import { useLocale } from "next-intl";
 
-export function NOInput({ name, label, placeholder = "", error = null, notFoundError }) {
+export function NOInput({ name, label, placeholder = "", error = null, notFoundError, defaultValue = null }) {
     const countryListRef = useRef(null);
 
     const locale = useLocale();
@@ -21,8 +21,7 @@ export function NOInput({ name, label, placeholder = "", error = null, notFoundE
         const nameB = countryNames.of(b.countryCode) ?? b.countryCode;
         return collator.compare(nameA, nameB);
     }), [countryNames, collator]);
-
-    const [selectedCountry, setSelectedCountry] = useState({ countryCode: "US", phoneCode: "+1", });
+    const [selectedCountry, setSelectedCountry] = useState({ countryCode: sortedCountries.find((item) => item === defaultValue?.phoneCode), phoneCode: defaultValue?.phoneCode || "+1", });
     const [filteredCountries, setFilteredCountries] = useState(sortedCountries);
     const [menuOpen, setMenuOpen] = useState(false);
 
@@ -81,6 +80,7 @@ export function NOInput({ name, label, placeholder = "", error = null, notFoundE
                     type="tel"
                     name={name}
                     id={name}
+                    defaultValue={defaultValue?.phone}
                     placeholder={placeholder} />
                 <input
                     // Phone number and phoneCode will be combined in the server action

@@ -3,10 +3,10 @@ import Image from "next/image";
 import dropdownIcon from "@/assets/icons/chevron-down.svg"
 import { useEffect, useRef, useState } from "react";
 
-export default function DropdownInput({ name, options = [], label, error = null, placeholder }) {
+export default function DropdownInput({ name, options = [], label, error = null, placeholder, defaultValue = null }) {
     const optionList = useRef(null);
 
-    const [selectedOption, setSelectedOption] = useState(options[0]);
+    const [selectedOption, setSelectedOption] = useState(options[defaultValue] || options[0]);
     const [menuOpen, setMenuOpen] = useState(false);
 
     function handleMenuClick() {
