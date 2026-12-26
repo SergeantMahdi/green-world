@@ -7,3 +7,11 @@ export function toStandardLanguage(locale) {
         return langParts[0].toLowerCase();
     return locale.toLowerCase();
 }
+
+export function checkTextInputIsValid(input) {
+    if (!input || input.length === 0) {
+        return false;
+    }
+
+    return true;
+}

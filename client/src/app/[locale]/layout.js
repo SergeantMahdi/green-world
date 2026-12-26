@@ -6,6 +6,7 @@ import "@/app/globals.css";
 import { toStandardLanguage } from "@/utilities/utilities";
 import Navbar from "@/components/navbar/navbar";
 import Footer from "@/components/footer/footer";
+import { Toaster } from "sonner";
 
 export async function generateMetadata({ params }) {
     const { locale } = await params;
@@ -41,6 +42,7 @@ export default async function LocaleLayout({ children, params }) {
             lang={language}>
             <NextIntlClientProvider>
                 <Navbar />
+                <Toaster position="top-right" richColors offset={{ top: 60 }} />
                 <main>
                     {children}
                 </main>
