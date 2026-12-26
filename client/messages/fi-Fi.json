@@ -1,0 +1,256 @@
+{
+    "Metadata": {
+        "layout": {
+            "title": "Green World",
+            "description": "Green World on pieni suomalainen startup-yritys. Sen tavoitteena on tehdä metsänistutuksesta edullisempaa ja helpompaa kuin perinteinen istutus"
+        },
+        "home": {
+            "title": "Etusivu | Green World",
+            "description": "Tutustu käytännöllisiin ja kustannustehokkaisiin metsänistutusratkaisuihin, joissa hyödynnetään siemenpalloja ja luonnonmukaisia ennallistamismenetelmiä."
+        },
+        "about": {
+            "title": "Tietoa meistä | Green World",
+            "description": "Tapaa tiimimme ja opi, kuinka Green World yhdistää paikallistuntemuksen, tutkimuksen ja käytännöllisen teknologian metsien ennallistamiseksi."
+        },
+        "approach": {
+            "title": "Lähestymistapamme | Green World",
+            "description": "Lue, kuinka siemenpallojen koostumus, ekologiset olosuhteet ja modernit levitysmenetelmät tukevat kestävää metsänistutusta."
+        },
+        "contact": {
+            "title": "Ota yhteyttä | Green World",
+            "description": "Ota yhteyttä Green Worldiin keskustellaksesi metsänistutusprojekteista, kumppanuuksista tai siemenpalloihin perustuvista ennallistamisratkaisuistamme."
+        }
+    },
+    "Navbar": {
+        "home": "Kotiin",
+        "about": "Tietoja meistä",
+        "approach": "Meidän lähestymistapamme",
+        "language": "Kieli",
+        "contact": "Ota yhteyttä"
+    },
+    "Footer": {
+        "company": {
+            "title": "Yritys",
+            "links": {
+                "link1": "Etusivu",
+                "link2": "Tietoa yrityksestämme",
+                "link3": "Toimintatapamme",
+                "link4": "Ota yhteyttä"
+            }
+        },
+        "external": {
+            "title": "Ulkoiset resurssit",
+            "links": {
+                "link1": "Savisiemenpallojen historia",
+                "link2": "Maatalousdroonit"
+            }
+        },
+        "contact": {
+            "title": "Yhteystiedot",
+            "country": "Suomi"
+        },
+        "developer": {
+            "title": "Tehty rakkaudella",
+            "name": "Mahdi Sartipzadeh"
+        }
+    },
+    "NotFound": {
+        "title": "Etsimääsi sivua ei löydy",
+        "button": "Palaa etusivulle"
+    },
+    "HomePage": {
+        "hero": {
+            "title": "Yksi siemen, rajaton metsä",
+            "description": "Green World on suomalainen yritys, joka valmistaa savipalloja ja levittää niitä kehittyneillä droneilla vaikeasti tavoitettavaan maastoon perinteisiä menetelmiä edullisemmin.",
+            "contact": "Ota yhteyttä",
+            "approach": "Meidän menetelmämme"
+        },
+        "process": {
+            "title": "Näin se toimii",
+            "description": "Prosessimme vie sinut räätälöidyistä siemenpalloista kasvavaan metsään – jokainen vaihe on suunniteltu, seurattu ja rakennettu tuloksia varten.",
+            "steps": {
+                "step1": {
+                    "counter": "1",
+                    "title": "Tutki maasto",
+                    "description": "Arvioimme maasi pinnanmuodot, ilmaston ja maaperän laadun. Näin voimme koostaa siemenpallot, jotka vastaavat juuri niiden kasvuympäristön olosuhteita."
+                },
+                "step2": {
+                    "counter": "2",
+                    "title": "Kartoita alue",
+                    "description": "Droonikartoitus tallentaa maasi muodon, kaltevuuden ja kasvillisuuden yksityiskohtaisesti. Syntyvä kartta näyttää tarkalleen, mihin kukin siemenpallo pudotetaan."
+                },
+                "step3": {
+                    "counter": "3",
+                    "title": "Koosta siemenpallot",
+                    "description": "Asiantuntijamme määrittävät siemenpallojen materiaalit ja niiden sekoitussuhteen ilman lämpötilan, sademäärän ja maaperän happamuuden perusteella."
+                },
+                "step4": {
+                    "counter": "4",
+                    "title": "Levitä droonilla",
+                    "description": "Toisen vaiheen karttaa seuraten droonit levittävät siemenpallot kaikkialle maallesi, myös alueille, joille ei pääse jalan. Istutus on nopeaa ja tarkkaa, eikä vaadi suurta maastotiimiä."
+                }
+            }
+        },
+        "feature": {
+            "title": "Miksi siemenpallot ja droonit",
+            "description": "Siemenpallot ja droonit ratkaisevat perinteisen istutuksen suurimmat ongelmat: korkeat kustannukset, rajallisen saavutettavuuden ja hitaat tulokset.",
+            "seedBall": {
+                "title": "Savisiemenpallot",
+                "feature1": "Ravitsevat jokaista siementä kompostilla ja kivennäisaineilla ensimmäisestä päivästä lähtien",
+                "feature2": "Suojaavat siemeniä savikuoren sisällä",
+                "feature3": "Mukauttavat koostumuksen maaperäsi ja ilmastosi mukaan",
+                "feature4": "Vaatii vain vähän ylläpitoa istutuksen jälkeen"
+            },
+            "drone": {
+                "title": "Drooni",
+                "feature1": "Vähentää suurten maastoryhmien tarvetta",
+                "feature2": "Pääsee vaikeakulkuisille alueille",
+                "feature3": "Seuraa kartoituskarttaa tarkan sijoittelun varmistamiseksi",
+                "feature4": "Kattaa suuria alueita lyhyemmässä ajassa"
+            }
+        },
+        "team": {
+            "title": "Tiimi",
+            "description": "Jokaisen metsän takana on asiantuntijatiimi, joka tutkii maaperäsi, suunnittelee siemenet ja lennättää droonia. Lue lisää yrityksestämme, perustajastamme ja missiostamme.",
+            "button": "Lue lisää meistä"
+        },
+        "contact": {
+            "title": "Keskustele asiantuntijoidemme kanssa",
+            "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
+            "button": "Ota yhteyttä"
+        }
+    },
+    "OurApproachPage": {
+        "hero": {
+            "title": "Toimintatapamme",
+            "description": "Lue lisää savisiemenpalloista ja niiden eduista tavallisiin siemeniin verrattuna."
+        },
+        "seedBall": {
+            "title": "”Mikä on savisiemenpallo”",
+            "description": "Savisiemenpallo on siemen, joka on kääritty pieneen savesta, kompostista ja kivennäisaineista koostuvaan kuoreen. Kuori suojaa siementä kuumuudelta, kylmyydeltä ja nälkäisiltä eläimiltä sekä turvaa sen ravinteiden saannin. Kun sade pehmittää saven, siemen itää suoraan laskeutumispaikalleen ilman kaivamista tai kastelua."
+        },
+        "seedSurvival": {
+            "title": "Suunniteltu selviytymään kaikissa olosuhteissa",
+            "description": "Savisiemenpallo on suunniteltu kasvamaan ankarissa olosuhteissa, ja se parantaa kasvuprosenttia paljaisiin siemeniin verrattuna.",
+            "features": {
+                "feature1": {
+                    "title": "Huonot sääolosuhteet",
+                    "description": "Kuumuus, kylmyys ja rankkasateet voivat kuivattaa paljaat siemenet tai huuhtoa ne pois. Kuori eristää siemenen ja sitoo kosteutta, jolloin siemen pysyy lepotilassa, kunnes olosuhteet ovat suotuisat kasvulle."
+                },
+                "feature2": {
+                    "title": "Eläimet",
+                    "description": "Linnut ja jyrsijät syövät usein suojaamattomia siemeniä. Savikuori piilottaa siemenen ja tekee sen löytämisestä ja syömisestä vaikeampaa."
+                },
+                "feature3": {
+                    "title": "Hyönteiset",
+                    "description": "Muurahaiset ja muut hyönteiset kuljettavat pois tai vahingoittavat suojaamattomia siemeniä. Kova savikuori toimii suojamuurina, kunnes siemen on valmis itämään."
+                }
+            }
+        },
+        "formulation": {
+            "title": "Räätälöity juuri sinulle",
+            "description": "Jokainen siemenpallo räätälöidään sen kasvupaikan mukaan. Asiantuntijamme tutkivat maaperäsi, ilmaston ja paikallisen villieläimistön ja valitsevat materiaalit sekä niiden suhteet sen mukaisesti. Tuloksena on juuri sinun olosuhteisiisi sopiva siemenpallo, ei kaikille sopiva yleisseos. Joitakin koostumukseen vaikuttavia tekijöitä ovat seuraavat.",
+            "factors": {
+                "factor1": "Auringonvalo ja varjostus",
+                "factor2": "Alkuperäiset kasvilajit",
+                "factor3": "Maaperän tyyppi",
+                "factor4": "Korkeus merenpinnasta",
+                "factor5": "Maaperän ravinteet"
+            }
+        },
+        "contact": {
+            "title": "Keskustele asiantuntijoidemme kanssa",
+            "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
+            "button": "Ota yhteyttä"
+        }
+    },
+    "About": {
+        "hero": {
+            "title": "Yrityksemme ja tiimimme",
+            "description": "Lue lisää tarinastamme, tiimistämme ja Green World perustajasta"
+        },
+        "story": {
+            "title": "Tarinamme",
+            "description": "Green World on nuori metsänistutusyritys, joka perustettiin vuonna 2024 yhden ajatuksen ympärille: tuoda metsät takaisin maille, joihin perinteinen istutus ei yllä. Olemme pieni asiantuntijatiimi, joten samat ihmiset, jotka tutkivat maatasi, kehittävät myös siemenpallosi ja suunnittelevat istutuksesi."
+        },
+        "mission": {
+            "title": "Tehtävämme",
+            "description": "Tehtävämme on tehdä metsänistutuksesta kaikkien maanomistajien ja maisemien saavutettavaa. Yhdistämällä räätälöidyt savisiemenpallot droonilevitykseen ennallistamme metsiä nopeammin, edullisemmin ja paikoissa, jotka olivat aiemmin ulottumattomissa."
+        },
+        "specialists": {
+            "title": "Tiimimme",
+            "description": "Green World on pieni tiimi, ja se on tarkoituksellista. Jokainen meistä työskentelee suoraan maallasi ensimmäisestä kartoituksesta viimeiseen pudotettuun siemenpalloon, joten tiedät aina, ketkä ovat metsäsi takana.",
+            "people": {
+                "specialist1": {
+                    "name": "David Jones",
+                    "about": "Kokenut lentäjämme, joka lennättää droonia maasi yllä"
+                },
+                "specialist2": {
+                    "name": "Sally Salvador",
+                    "about": "Maaperätutkijamme, joka arvioi maasi maaperän laadun"
+                },
+                "specialist3": {
+                    "name": "Sam Johnson",
+                    "about": "Paikkatietoasiantuntija, joka analysoi satelliittikuvia löytääkseen parhaat istutusalueet"
+                }
+            }
+        },
+        "founder": {
+            "title": "Perustaja",
+            "description": "Adam Paula on Green Worldin perustaja ja toimitusjohtaja. Koska ihmiskunta asettaa teknologian yhä useammin planeetan edelle, hänen tehtävänään on palauttaa tasapaino ja tehdä maailmasta vihreämpi paikka elää."
+        },
+        "contact": {
+            "title": "Keskustele asiantuntijoidemme kanssa",
+            "description": "Tarvitsetko lisätietoja tai oletko epävarma lähestymistavasta? Keskustele asiantuntijoidemme kanssa saadaksesi vastaukset kaikkiin kysymyksiisi.",
+            "button": "Ota yhteyttä"
+        }
+    },
+    "Contact": {
+        "title": "Keskustellaan maastasi",
+        "description": "Kerro meille maastasi, vaikka se olisi jyrkkää, syrjäistä tai vaikeapääsyistä. Olemme kolmen hengen tiimi, joten pääset puhumaan suoraan niiden asiantuntijoiden kanssa, jotka tutkivat alueesi ja suunnittelevat istutuksesi. Lähetä meille viesti, niin palaamme sinulle seuraavien vaiheiden merkeissä.",
+        "inputs": {
+            "optional": "Valinnainen",
+            "name": {
+                "label": "Koko nimi",
+                "placeholder": "Esimerkki: Emma Bolton"
+            },
+            "email": {
+                "label": "Sähköpostiosoite",
+                "placeholder": "Esimerkki: example@gmail.com"
+            },
+            "phone": {
+                "label": "Puhelinnumero",
+                "placeholder": "Esimerkki: 234 999 4567",
+                "notFound": "Ei löytynyt"
+            },
+            "landSize": {
+                "label": "Alueen arvioitu koko",
+                "options": {
+                    "option1": "Yli hehtaari",
+                    "option2": "Alle hehtaari"
+                }
+            },
+            "landType": {
+                "label": "Maastotyyppi",
+                "options": {
+                    "option1": "Viljelysmaa",
+                    "option2": "Rinne",
+                    "option3": "Palon runtelema alue",
+                    "option4": "Muu"
+                }
+            },
+            "country": {
+                "label": "Maa",
+                "placeholder": "Esimerkki: Yhdysvallat"
+            },
+            "about": {
+                "label": "Kerro meille projektista",
+                "placeholder": "Kuvaile, mitä haluat tehdä"
+            }
+        },
+        "button": {
+            "submit": "Lähetä",
+            "pending": "Lähetetään..."
+        }
+    }
+}

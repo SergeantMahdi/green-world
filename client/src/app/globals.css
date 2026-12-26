@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+:root {
+  --background-color: #F9F9F9;
+  --text-dark: #000;
+  --text-light: #fff;
+  --primary-color-900: #71D94F;
+  --primary-color-800: #83ED60;
+  --primary-color-700: #96F078;
+  --primary-color-600: #A8F090;
+  --primary-color-500: #B9EFA7;
+  --primary-color-400: #CCEEC0;
+  --primary-color-300: #EEF8EF;
+  --primary-color-200: #F9F9F9;
+  --primary-color-100: #ffffff;
+  --danger-color-900: hsl(0, 72%, 51%);
+  --danger-color-800: hsl(0, 72%, 56%);
+  --danger-color-700: hsl(0, 72%, 61%);
+  --danger-color-600: hsl(0, 72%, 66%);
+  --danger-color-500: hsl(0, 72%, 71%);
+  --gray-color: #8F8C8C;
+
+  --max-width: 77.25rem;
+
+  --paddingX-phone: 16px;
+  --paddingX-tablet: 36px;
+
+  /*smallest size of each heading*/
+  --h1-size: 2.25rem;
+  --h2-size: 1.5rem;
+  --h3-size: 1.25rem;
+
+
+
+  /*Image on different devices*/
+  --image-w-phone: 100%;
+  --image-h-phone: 236px;
+  --image-w-tablet: 100%;
+  --image-h-tablet: 336px;
+  --image-w-desktop: 306px;
+  --image-h-desktop: 186px;
+
+
+
+  --gap-main-items: 36px;
+}
+
+/*Tailwind utilities*/
+
+@theme inline {
+  --font-sans: var(--next-font-inter), Arial, Helvetica, sans-serif;
+  --font-serif: var(--next-font-noto-serif), ui-serif, Georgia, serif;
+  --font-persian: var(--next-font-vazirmatn), Tahoma, sans-serif;
+}
+
+
+@theme {
+  --breakpoint-nav-sm: 50.125rem;
+  --breakpoint-md: 60.25rem;
+}
+
+/*General styling*/
+
+
+
+@layer base {
+  body {
+    background-color: var(--background-color);
+    color: var(--text-dark);
+    font-family: var(--next-font-inter), Arial, Helvetica, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--next-font-noto-serif), Georgia, serif;
+  }
+
+  h1 {
+    font-size: var(--h1-size);
+  }
+
+  h2 {
+    font-size: var(--h2-size);
+  }
+
+  h3 {
+    font-size: var(--h3-size);
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-main-items);
+  }
+
+
+
+  :lang(fa) {
+    font-family: var(--next-font-vazirmatn), Tahoma, sans-serif;
+  }
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --h1-size: 4rem;
+    --h2-size: 2.25rem;
+    --h3-size: 1.5rem;
+  }
+}
+
+@utility bg-primary-300 {
+  background-color: var(--primary-color-300);
+}
+
+@utility bg-primary-900 {
+  background-color: var(--primary-color-900);
+}
+
+@utility text-gray {
+  color: var(--gray-color);
+}
+
+@utility border-gray {
+  border-color: var(--gray-color);
+}
+
+@utility text-danger-900 {
+  color: var(--danger-color-900);
+}
+
+@utility text-danger-800 {
+  color: var(--danger-color-800);
+}
+
+@utility bg-danger-900 {
+  background-color: var(--danger-color-900);
+}
+
+@utility bg-danger-800 {
+  background-color: var(--danger-color-800);
+}
+
+/*Custom reusable classes*/
+
+.transition-smooth {
+  @apply duration-300 ease-in-out;
+}
+
+.section-padding {
+  @apply px-[var(--paddingX-phone)] sm:px-[var(--paddingX-tablet)];
+}
+
+.max-w {
+  /*Used for all parent containers except top sections to keep the styling in wide screens*/
+  @apply max-w-[var(--max-width)];
+}
+
+.page-section {
+  @apply w-full flex justify-center;
+}
+
+.vertical-gap {
+  @apply flex flex-col gap-[var(--gap-main-items)];
+}
+
+.image {
+  object-fit: cover;
+  object-position: center;
+}
+
+.image-size {
+  width: var(--image-w-phone);
+  height: var(--image-h-phone);
+}
+
+.hero-background {
+  background-size: cover;
+  background-position: center;
+}
+
+@media (min-width: 40rem) {
+  .image-size {
+    width: var(--image-w-tablet);
+    height: var(--image-h-tablet);
+  }
+}
+
+@media (min-width: 60.25rem) {
+  .image-size {
+    width: var(--image-w-desktop);
+    height: var(--image-h-desktop);
+  }
+}

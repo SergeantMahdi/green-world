@@ -1,0 +1,256 @@
+{
+    "Metadata": {
+        "layout": {
+            "title": "Green World",
+            "description": "Green World is a small startup based in Finland. and it's plan is to make reforestation cheaper and easier than the traditional one"
+        },
+        "home": {
+            "title": "Home | Green World",
+            "description": "Discover practical, cost-effective reforestation solutions using seed balls and nature-inspired restoration methods."
+        },
+        "about": {
+            "title": "About Us | Green World",
+            "description": "Meet the team and learn how Green World combines local knowledge, research, and practical technology to restore forests."
+        },
+        "approach": {
+            "title": "Our Approach | Green World",
+            "description": "Learn how seed-ball formulation, ecological conditions, and modern deployment methods support resilient reforestation."
+        },
+        "contact": {
+            "title": "Contact Us | Green World",
+            "description": "Contact Green World to discuss reforestation projects, partnerships, or our seed-ball restoration solutions."
+        }
+    },
+    "Navbar": {
+        "home": "Home",
+        "about": "About Us",
+        "approach": "Our Approach",
+        "language": "Language",
+        "contact": "Contact Us"
+    },
+    "Footer": {
+        "company": {
+            "title": "Company",
+            "links": {
+                "link1": "Home",
+                "link2": "About Our Company",
+                "link3": "Our Approach",
+                "link4": "Contact Us"
+            }
+        },
+        "external": {
+            "title": "External Resources",
+            "links": {
+                "link1": "History Of Clay Seed Balls",
+                "link2": "Agricultural Drones"
+            }
+        },
+        "contact": {
+            "title": "Contact Information",
+            "country": "Finland"
+        },
+        "developer": {
+            "title": "Made With Love By",
+            "name": "Mahdi Sartipzadeh"
+        }
+    },
+    "NotFound": {
+        "title": "The Page You're looking for doesn't exist",
+        "button": "Go Back Home"
+    },
+    "HomePage": {
+        "hero": {
+            "title": "One Seed, A Boundless Forest",
+            "description": "Green World is a Finland-based company that formulates clay seed balls and scatters them by using advanced drones on hard-to-reach terrain at lower cost than traditional ways.",
+            "contact": "Get in touch",
+            "approach": "Our method"
+        },
+        "process": {
+            "title": "How It Works",
+            "description": "Our process takes you from custom-formulated seed balls to a growing forest, with every step planned, tracked, and built for results.",
+            "steps": {
+                "step1": {
+                    "counter": "1",
+                    "title": "Examine The Land",
+                    "description": "We assess the terrain, climate and soil quality of your land. This lets us formulate seed balls matched to the exact conditions where they’ll grow."
+                },
+                "step2": {
+                    "counter": "2",
+                    "title": "Map The Land",
+                    "description": "A drone survey captures your land’s shape, slope, and vegetation in detail. The resulting map shows us exactly where to drop each seed ball."
+                },
+                "step3": {
+                    "counter": "3",
+                    "title": "Formulate The Seed Balls",
+                    "description": "Our specialists determine the seed ball materials and their ratio, based on the weather temperature , rainfall and soil acidity."
+                },
+                "step4": {
+                    "counter": "4",
+                    "title": "Disperse By Drone",
+                    "description": "Following the map from step two, drones scatter the seed balls across your land, including areas people can’t reach on foot. Planting is fast, precise, and needs no large field crew."
+                }
+            }
+        },
+        "feature": {
+            "title": "Why Seed Balls and Drones",
+            "description": "Seed balls and drones solve the biggest problems of traditional planting: high cost, limited access, and slow results.",
+            "seedBall": {
+                "title": "Clay Seed Balls",
+                "feature1": "Feed each seed with compost and minerals from day one",
+                "feature2": "Protect seeds inside a clay shell",
+                "feature3": "Match the formula to your land’s climate and soil",
+                "feature4": "Need little upkeep after planting"
+            },
+            "drone": {
+                "title": "Drone",
+                "feature1": "Reduces the need for large field crews",
+                "feature2": "Has access to hard-to-reach areas",
+                "feature3": "Follows the survey map for precise placement",
+                "feature4": "Covers large areas in less time"
+            }
+        },
+        "team": {
+            "title": "The Team",
+            "description": "Behind every forest, there is a team of specialists who study your land, design the seeds and fly the drone. Find out more about our company, founder and mission.",
+            "button": "Know more about us"
+        },
+        "contact": {
+            "title": "Talk To Our Specialists",
+            "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
+            "button": "Get in touch"
+        }
+    },
+    "OurApproachPage": {
+        "hero": {
+            "title": "Our Approach",
+            "description": "Know more about clay seed balls and their advantages over ordinary seeds."
+        },
+        "seedBall": {
+            "title": "“What Is a Clay Seed Ball”",
+            "description": "A clay seed ball is a seed wrapped in a small shell of clay, compost, and minerals. The shell protects the seed from heat, cold, and hungry animals, and keeps it supplied with nutrients. When rain softens the clay, the seed germinates right where it landed, with no digging or watering needed."
+        },
+        "seedSurvival": {
+            "title": "Built To Survive In Any Condition",
+            "description": "A clay seed ball is designed to grow under harsh conditions and increases the growth rate compared to bare seeds.",
+            "features": {
+                "feature1": {
+                    "title": "Bad weather Condition",
+                    "description": "Heat, cold, and heavy rain can dry out or wash away bare seeds. The shell insulates the seed and holds in moisture, and it stays dormant until conditions are right for growth"
+                },
+                "feature2": {
+                    "title": "Animals",
+                    "description": "Birds and rodents often eat exposed seeds. The clay shell hides the seed and makes it harder to find and eat."
+                },
+                "feature3": {
+                    "title": "Insects",
+                    "description": "Ants and other insects carry off or damage unprotected seeds. The hard clay shell acts as a barrier until the seed is ready to sprout."
+                }
+            }
+        },
+        "formulation": {
+            "title": "Formulated Exclusively For You",
+            "description": "Every seed ball is formulated for the land it will grow on. Our specialists study your soil, climate, and local wildlife, then choose the materials and their ratio to match. The result is a seed ball built for your conditions, not a one-size-fits-all mix. Some condition that affects formula are as follows.",
+            "factors": {
+                "factor1": "Sun Light And Shades",
+                "factor2": "Native Plant species",
+                "factor3": "Soil Type",
+                "factor4": "Elevation",
+                "factor5": "Soil Nutrients"
+            }
+        },
+        "contact": {
+            "title": "Talk To Our Specialists",
+            "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
+            "button": "Get in touch"
+        }
+    },
+    "About": {
+        "hero": {
+            "title": "Our Company and Team",
+            "description": "Know more about our story, team and the founder of Green World"
+        },
+        "story": {
+            "title": "Our Story",
+            "description": "Green World is a young reforestation company that was founded in 2024 and built around one idea: bring forests back to land that traditional planting can’t reach. We’re a small team of specialists, so the people who study your land are the same ones who formulate your seed balls and plan your planting."
+        },
+        "mission": {
+            "title": "Our Mission",
+            "description": "Our mission is to make reforestation accessible to every landowner and every landscape. By combining custom clay seed balls with drone delivery, we restore forests faster, at a lower cost, and in places that were once out of reach."
+        },
+        "specialists": {
+            "title": "Our Team",
+            "description": "Green World is a small team, and that’s on purpose. Each of us works directly on your land, from the first survey to the last seed ball dropped, so you always know who is behind your forest.",
+            "people": {
+                "specialist1": {
+                    "name": "David Jones",
+                    "about": "Our experienced pilot and pilot the drone over your land"
+                },
+                "specialist2": {
+                    "name": "Sally Salvador",
+                    "about": "Our Soil scientist who evaluates the quality of your land's soil"
+                },
+                "specialist3": {
+                    "name": "Sam Johnson",
+                    "about": "The Geospatial Specialist, he analyzes the satelite imagery to pinpoint the best zones for planting"
+                }
+            }
+        },
+        "founder": {
+            "title": "Founder",
+            "description": "Adam Paula is the founder and CEO of Green World. With humanity increasingly prioritizing technology over the planet, his mission is to restore the balance and make the world a greener place to live."
+        },
+        "contact": {
+            "title": "Talk To Our Specialists",
+            "description": "Do you need more information or unsure about the approach? Talk to our specialists to answer all the questions.",
+            "button": "Get in touch"
+        }
+    },
+    "Contact": {
+        "title": "Let’s Talk About Your Land",
+        "description": "Tell us about your land, even if it’s steep, remote, or hard to reach. We’re a team of three, so you’ll talk directly with the specialists who would study your site and plan your planting. Send us a message, and we’ll get back to you with next steps.",
+        "inputs": {
+            "optional": "Optional",
+            "name": {
+                "label": "Full name",
+                "placeholder": "Example: Emma Bolton"
+            },
+            "email": {
+                "label": "Email Address",
+                "placeholder": "Example: example@gmail.com"
+            },
+            "phone": {
+                "label": "Phone Number",
+                "placeholder": "Example: 234 999 4567",
+                "notFound": "Not Found"
+            },
+            "landSize": {
+                "label": "Approximate land size",
+                "options": {
+                    "option1": "More than an acre/hectare",
+                    "option2": "Less than an acre/hectare"
+                }
+            },
+            "landType": {
+                "label": "Land type",
+                "options": {
+                    "option1": "Farmland",
+                    "option2": "Hillside",
+                    "option3": "Burned area",
+                    "option4": "Other"
+                }
+            },
+            "country": {
+                "label": "Country",
+                "placeholder": "Example: United States"
+            },
+            "about": {
+                "label": "Tell us about the project",
+                "placeholder": "Describe what you want to do"
+            }
+        },
+        "button": {
+            "submit": "Submit",
+            "pending": "Submitting..."
+        }
+    }
+}
