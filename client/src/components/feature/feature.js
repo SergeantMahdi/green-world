@@ -19,8 +19,6 @@ export function FeatureItem({ text }) {
 
 export function FeatureList({ children, title, variant = "light" }) {
     const style = variants[variant];
-    console.log(style);
-    console.log(variant);
 
     return (
         <div className={`w-full ${style.container} section-padding py-[36px]`}>
