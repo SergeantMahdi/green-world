@@ -212,22 +212,35 @@
             "optional": "Valinnainen",
             "name": {
                 "label": "Koko nimi",
-                "placeholder": "Esimerkki: Emma Bolton"
+                "placeholder": "Esimerkki: Emma Bolton",
+                "errors": {
+                    "emptyError": "Koko nimi ei voi olla tyhjä"
+                }
             },
             "email": {
                 "label": "Sähköpostiosoite",
-                "placeholder": "Esimerkki: example@gmail.com"
+                "placeholder": "Esimerkki: example@gmail.com",
+                "errors": {
+                    "emptyError": "Sähköpostiosoite ei voi olla tyhjä",
+                    "invalid": "Sähköpostiosoite on virheellinen"
+                }
             },
             "phone": {
                 "label": "Puhelinnumero",
                 "placeholder": "Esimerkki: 234 999 4567",
-                "notFound": "Ei löytynyt"
+                "notFound": "Ei löytynyt",
+                "errors": {
+                    "invalid": "Anna kelvollinen puhelinnumero"
+                }
             },
             "landSize": {
                 "label": "Alueen arvioitu koko",
                 "options": {
-                    "option1": "Yli hehtaari",
-                    "option2": "Alle hehtaari"
+                    "option1": "Yli hehtaari / eekkeri",
+                    "option2": "Alle hehtaari / eekkeri"
+                },
+                "errors": {
+                    "invalid": "Valitse jokin olemassa olevista vaihtoehdoista"
                 }
             },
             "landType": {
@@ -237,15 +250,24 @@
                     "option2": "Rinne",
                     "option3": "Palon runtelema alue",
                     "option4": "Muu"
+                },
+                "errors": {
+                    "invalid": "Valitse jokin olemassa olevista vaihtoehdoista"
                 }
             },
             "country": {
                 "label": "Maa",
-                "placeholder": "Esimerkki: Yhdysvallat"
+                "placeholder": "Esimerkki: Yhdysvallat",
+                "errors": {
+                    "emptyError": "Maa ei voi olla tyhjä"
+                }
             },
             "about": {
                 "label": "Kerro meille projektista",
-                "placeholder": "Kuvaile, mitä haluat tehdä"
+                "placeholder": "Kuvaile, mitä haluat tehdä",
+                "errors": {
+                    "emptyError": "Lisää enemmän tietoa projektistasi"
+                }
             }
         },
         "button": {

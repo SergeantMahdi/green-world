@@ -51,6 +51,16 @@ export default function Form({ action }) {
         },
     ]
 
+    const errors = {
+        name: state?.errors?.fullname ? translate(`inputs.name.errors.${state?.errors?.fullname}`) : null,
+        email: state?.errors?.email ? translate(`inputs.email.errors.${state?.errors?.email}`) : null,
+        phone: state?.errors?.phone ? translate(`inputs.phone.errors.${state?.errors?.phone}`) : null,
+        landSize: state?.errors?.landSize ? state?.errors?.landSize : null,
+        landType: state?.errors?.landType ? state?.errors?.landSize : null,
+        country: state?.errors?.country ? translate(`inputs.country.errors.${state?.errors?.country}`) : null,
+        information: state?.errors?.information ? translate(`inputs.about.errors.${state?.errors?.information}`) : null,
+    }
+
     return (
         <form
             action={formAction}
@@ -59,14 +69,14 @@ export default function Form({ action }) {
                 name="fullname"
                 label={translate("inputs.name.label")}
                 placeholder={translate("inputs.name.placeholder")}
-                error={state?.errors?.fullname}
+                error={errors.name}
                 defaultValue={state?.value?.fullname}
             />
             <Input
                 name="email"
                 label={translate("inputs.email.label")}
                 placeholder={translate("inputs.email.placeholder")}
-                error={state?.errors?.email}
+                error={errors.email}
                 defaultValue={state?.value?.email}
             />
             <NOInput
@@ -74,28 +84,29 @@ export default function Form({ action }) {
                 label={translate("inputs.phone.label")}
                 notFoundError={translate("inputs.phone.notFound")}
                 placeholder={translate("inputs.phone.placeholder")}
-                error={state?.errors?.phone}
+                error={errors.phone}
                 defaultValue={{ phone: state?.value?.phone, phoneCode: state?.value?.phoneCode }}
+                optional={translate("inputs.optional")}
             />
             <DropdownInput
                 name={"landSize"}
                 options={landSizeOptions}
                 label={translate("inputs.landSize.label")}
-                error={state?.errors?.landSize}
+                error={errors.landSize}
                 defaultValue={state?.value?.landSize}
             />
             <DropdownInput
                 name={"landType"}
                 options={landTypeOptions}
                 label={translate("inputs.landType.label")}
-                error={state?.errors?.landType}
+                error={errors.landType}
                 defaultValue={state?.value?.landType}
             />
             <Input
                 name="country"
                 label={translate("inputs.country.label")}
                 placeholder={translate("inputs.country.placeholder")}
-                error={state?.errors?.country}
+                error={errors.country}
                 defaultValue={state?.value?.country}
 
             />
@@ -103,7 +114,7 @@ export default function Form({ action }) {
                 name="information"
                 label={translate("inputs.about.label")}
                 placeholder={translate("inputs.about.placeholder")}
-                error={state?.errors?.information}
+                error={errors.information}
                 defaultValue={state?.value?.information}
             />
             <SubmitButton disabled={isPending}>

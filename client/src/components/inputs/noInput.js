@@ -5,7 +5,7 @@ import Image from "next/image";
 import countries from "./countries";
 import { useLocale } from "next-intl";
 
-export function NOInput({ name, label, placeholder = "", error = null, notFoundError, defaultValue = null }) {
+export function NOInput({ name, label, placeholder = "", error = null, notFoundError, defaultValue = null, optional = null }) {
     const countryListRef = useRef(null);
 
     const locale = useLocale();
@@ -65,9 +65,12 @@ export function NOInput({ name, label, placeholder = "", error = null, notFoundE
                     htmlFor={name}>
                     {label}
                 </label>
-                <span className="text-gray">
-                    (Optional)
-                </span>
+                {
+                    optional &&
+                    <span className="text-gray">
+                        ({optional})
+                    </span>
+                }
             </div>
             <div
                 ref={countryListRef}

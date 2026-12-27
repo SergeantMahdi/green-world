@@ -212,22 +212,35 @@
             "optional": "اختیاری",
             "name": {
                 "label": "نام و نام خانوادگی",
-                "placeholder": "مثال: Emma Bolton"
+                "placeholder": "مثال: Emma Bolton",
+                "errors": {
+                    "emptyError": "نام و نام خانوادگی نمی‌تواند خالی باشد"
+                }
             },
             "email": {
                 "label": "نشانی ایمیل",
-                "placeholder": "مثال: example@gmail.com"
+                "placeholder": "مثال: example@gmail.com",
+                "errors": {
+                    "emptyError": "ایمیل نمی‌تواند خالی باشد",
+                    "invalid": "ایمیل نامعتبر است"
+                }
             },
             "phone": {
                 "label": "شماره تلفن",
                 "placeholder": "مثال: 234 999 4567",
-                "notFound": "یافت نشد"
+                "notFound": "یافت نشد",
+                "errors": {
+                    "invalid": "یک شماره تلفن معتبر وارد کنید"
+                }
             },
             "landSize": {
                 "label": "مساحت تقریبی زمین",
                 "options": {
                     "option1": "بیشتر از یک هکتار",
                     "option2": "کمتر از یک هکتار"
+                },
+                "errors": {
+                    "invalid": "از بین گزینه‌های موجود انتخاب کنید"
                 }
             },
             "landType": {
@@ -237,15 +250,24 @@
                     "option2": "دامنه تپه یا کوه",
                     "option3": "منطقه سوخته",
                     "option4": "سایر"
+                },
+                "errors": {
+                    "invalid": "از بین گزینه‌های موجود انتخاب کنید"
                 }
             },
             "country": {
                 "label": "کشور",
-                "placeholder": "مثال: ایالات متحده"
+                "placeholder": "مثال: ایالات متحده",
+                "errors": {
+                    "emptyError": "نام کشور نمی‌تواند خالی باشد"
+                }
             },
             "about": {
                 "label": "درباره پروژه به ما بگویید",
-                "placeholder": "توضیح دهید چه کاری می‌خواهید انجام دهید"
+                "placeholder": "توضیح دهید چه کاری می‌خواهید انجام دهید",
+                "errors": {
+                    "emptyError": "اطلاعات بیشتری درباره پروژه خود وارد کنید"
+                }
             }
         },
         "button": {
