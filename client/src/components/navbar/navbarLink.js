@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 export default function NavbarLink({ href, localeName, scrolled, className, onClick = () => { } }) {
     const pathname = usePathname();
     const translate = useTranslations("Navbar");
-    const isLinkActive = pathname === href && pathname !== "/contact";
+    const isLinkActive = pathname === href;
 
     return (
         <li
