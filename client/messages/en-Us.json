@@ -212,22 +212,35 @@
             "optional": "Optional",
             "name": {
                 "label": "Full name",
-                "placeholder": "Example: Emma Bolton"
+                "placeholder": "Example: Emma Bolton",
+                "errors": {
+                    "emptyError": "Full name can't be empty"
+                }
             },
             "email": {
                 "label": "Email Address",
-                "placeholder": "Example: example@gmail.com"
+                "placeholder": "Example: example@gmail.com",
+                "errors": {
+                    "emptyError": "Email can't be empty",
+                    "invalid": "Email is invalid"
+                }
             },
             "phone": {
                 "label": "Phone Number",
                 "placeholder": "Example: 234 999 4567",
-                "notFound": "Not Found"
+                "notFound": "Not Found",
+                "errors": {
+                    "invalid": "Enter a valid phone number"
+                }
             },
             "landSize": {
                 "label": "Approximate land size",
                 "options": {
                     "option1": "More than an acre/hectare",
                     "option2": "Less than an acre/hectare"
+                },
+                "errors": {
+                    "invalid": "Choose between existing options"
                 }
             },
             "landType": {
@@ -237,15 +250,24 @@
                     "option2": "Hillside",
                     "option3": "Burned area",
                     "option4": "Other"
+                },
+                "errors": {
+                    "invalid": "Choose between existing options"
                 }
             },
             "country": {
                 "label": "Country",
-                "placeholder": "Example: United States"
+                "placeholder": "Example: United States",
+                "errors": {
+                    "emptyError": "Country can't be empty"
+                }
             },
             "about": {
                 "label": "Tell us about the project",
-                "placeholder": "Describe what you want to do"
+                "placeholder": "Describe what you want to do",
+                "errors": {
+                    "emptyError": "Include more information about your project"
+                }
             }
         },
         "button": {

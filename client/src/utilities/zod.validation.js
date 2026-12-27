@@ -1,9 +1,9 @@
 import { z } from "zod";
 
 export const formSchema = z.object({
-    fullname: z.string().trim().min(1, "Full name can't be empty"),
-    email: z.string().trim().min(1, "Email can't be empty").pipe(
-        z.string().email("Email is invalid")
+    fullname: z.string().trim().min(1, "emptyError"),
+    email: z.string().trim().min(1, "emptyError").pipe(
+        z.string().email("invalid")
     ),
     phone: z.string().trim().optional()
         .refine(
@@ -11,7 +11,7 @@ export const formSchema = z.object({
                 if (value === undefined || value === "") return true;
                 return /^\+?[1-9\d][\d\s]*$/.test(value);
             },
-            "Enter a valid phone number",
+            "invalid",
         )
         .transform((value) => {
             if (!value) return undefined;
@@ -22,10 +22,10 @@ export const formSchema = z.object({
         .refine(
             (value) => value === undefined ||
                 (/^\+?[1-9]\d{9,12}$/.test(value)),
-            "Enter a valid phone number",
+            "invalid",
         ),
     landSize: z.enum(["Large", "Small"]),
     landType: z.enum(["Farmland", "Hillside", "Burned area", "Other"]),
-    country: z.string().trim().min(1, "Country can't be empty"),
-    information: z.string().trim().min(1, "Include more information about your project")
+    country: z.string().trim().min(1, "emptyError"),
+    information: z.string().trim().min(1, "emptyError")
 })
