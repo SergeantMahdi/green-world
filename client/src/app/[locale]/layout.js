@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import "@/app/globals.css";
 import { toStandardLanguage } from "@/utilities/utilities";
 import Navbar from "@/components/navbar/navbar";
-import Footer from "@/components/footer/footer";
+import Footer from "@/components/footer";
 import { Toaster } from "sonner";
 
 export async function generateMetadata({ params }) {

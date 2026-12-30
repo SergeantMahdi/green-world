@@ -1,9 +1,9 @@
 "use client"
 import { useActionState, useEffect } from "react"
-import { Input, TextArea } from "@/components/inputs/inputs";
-import { NOInput } from "@/components/inputs/noInput";
-import DropdownInput from "@/components/inputs/dropdownInput";
-import SubmitButton from "@/components/inputs/buttons";
+import { Input, TextArea } from "@/features/contact/components/inputs";
+import { NOInput } from "@/features/contact/components/noInput";
+import DropdownInput from "@/features/contact/components/dropdownInput";
+import SubmitButton from "@/features/contact/components/buttons";
 import { useTranslations } from "next-intl";
 import { toast } from "sonner";
 

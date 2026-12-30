@@ -1,18 +1,17 @@
 import { getTranslations } from "next-intl/server";
 import "./homepage.css"
 import teamImage from "@/assets/images/team-work-3.webp"
-import ProcessItem from "@/components/process/processItem";
+import { ProcessItem, ProcessList } from "@/components/process/process";
 import examineImage from "@/assets/images/soil-examination.webp"
 import mappingImage from "@/assets/images/map-land.webp"
 import formulatingImage from "@/assets/images/formulating-seed-ball.webp"
 import droneImage from "@/assets/images/disperse-with-drone.webp"
-import ProcessList from "@/components/process/processList";
-import { PrimaryButton, ActionButton } from "@/components/buttons/buttons";
-import SectionHeader from "@/components/sectionHeader/sectionHeader";
-import { FeatureList, FeatureItem } from "@/components/feature/feature";
-import Spotlight from "@/components/spotlight/spotlight";
-import ContactSection from "@/components/contactSection/contactSection";
-import PageHero from "@/components/pageHero/pageHero";
+import { PrimaryButton, ActionButton } from "@/components/buttons";
+import SectionHeader from "@/components/sectionHeader";
+import { FeatureList, FeatureItem } from "@/features/home/components/feature";
+import Spotlight from "@/components/spotlight";
+import ContactSection from "@/components/contactSection";
+import PageHero from "@/components/pageHero";
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;

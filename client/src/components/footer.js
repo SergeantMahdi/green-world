@@ -4,9 +4,49 @@ import phoneIcon from "@/assets/icons/phone.svg"
 import finlandIcon from "@/assets/icons/finland.png"
 import { Link } from "@/libraries/i18n/navigation"
 import Image from "next/image"
-import ResourceList from "./resourceList"
-import ResourceLink from "./resourceItem"
 import { getTranslations } from "next-intl/server"
+
+function ResourceList({ title, children }) {
+    return (
+        <div>
+            <h3 className="mb-5">
+                {title}
+            </h3>
+            <ul className="flex flex-col gap-[24px]">
+                {
+                    children
+                }
+            </ul>
+        </div>
+    )
+};
+
+
+function ResourceLink({ children, href, onNewTap = false }) {
+
+    return (
+        <li>
+            {
+                !onNewTap ?
+                    <Link
+                        className="sm:hover:text-white transition-colors"
+                        href={href}>
+                        {children}
+                    </Link>
+                    :
+                    <a
+                        className="sm:hover:text-white transition-colors"
+                        href={href}
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        {children}
+                    </a>
+            }
+        </li>
+    )
+};
+
+
 const navigationLinks = [
     {
         href: "/",

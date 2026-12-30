@@ -1,6 +1,6 @@
-import SectionHeader from "../sectionHeader/sectionHeader";
+import SectionHeader from "./sectionHeader";
 import Image from "next/image";
-import { SecondaryButton } from "../buttons/buttons";
+import { SecondaryButton } from "./buttons";
 export default function Spotlight({ title, description, action = { href: null, label: null }, imageSrc }) {
 
     return (

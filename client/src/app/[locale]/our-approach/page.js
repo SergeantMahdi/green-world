@@ -1,14 +1,14 @@
 import { getTranslations } from "next-intl/server"
 import "./ourApproachpage.css"
-import Spotlight from "@/components/spotlight/spotlight";
+import Spotlight from "@/components/spotlight";
 import seedBallImage from "@/assets/images/clay-seed-balls.webp";
 import weatherImage from "@/assets/images/cold-weather-2.webp";
 import animalImage from "@/assets/images/wildlife.webp";
 import insectImage from "@/assets/images/insects.webp";
-import SectionHeader from "@/components/sectionHeader/sectionHeader";
-import Card from "@/components/cards/cards";
-import ContactSection from "@/components/contactSection/contactSection";
-import PageHero from "@/components/pageHero/pageHero";
+import SectionHeader from "@/components/sectionHeader";
+import Card from "@/features/our-approach/components/cards";
+import ContactSection from "@/components/contactSection";
+import PageHero from "@/components/pageHero";
 
 export async function generateMetadata({ params }) {
     const { locale } = await params;

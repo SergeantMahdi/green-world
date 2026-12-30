@@ -1,7 +1,16 @@
 import "./process.css"
 import Image from "next/image";
 
-export default function ProcessItem({ count, title, description, imageSrc }) {
+
+export function ProcessList({ children }) {
+
+    return (
+        <ol className="flex flex-col justify-center w-full max-w">
+            {children}
+        </ol>)
+};
+
+export function ProcessItem({ count, title, description, imageSrc }) {
 
     return (
         <li className="divider">
