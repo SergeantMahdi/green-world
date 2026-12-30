@@ -7,19 +7,6 @@ import { contactFormLimiter } from '@/libraries/rateLimiter/rateLimiter';
 import { getClientIp } from '@/utilities/getClientIp';
 export async function saveContactSubmission(prevState, formData) {
 
-
-    const clientIp = await getClientIp();
-    if (!clientIp && process.env.NODE_ENV === "production") {
-        return { success: false, message: "The server can't process your request" };
-    }
-    const { success } = await contactFormLimiter.limit(`contact-form:${clientIp}`);
-    if (!success) {
-        return {
-            success: false,
-            message: 'You have submitted this form too many times. Please wait for 5 minutes.',
-        };
-    }
-
     const data = {
         fullname: formData.get("fullname"),
         email: formData.get("email"),
@@ -35,6 +22,18 @@ export async function saveContactSubmission(prevState, formData) {
 
     if (!validationResult.success) {
         return { value: { ...data }, errors: z.flattenError(validationResult.error).fieldErrors };
+    }
+
+    const clientIp = await getClientIp();
+    if (!clientIp && process.env.NODE_ENV === "production") {
+        return { success: false, message: "The server can't process your request" };
+    }
+    const { success } = await contactFormLimiter.limit(`contact-form:${clientIp}`);
+    if (!success) {
+        return {
+            success: false,
+            message: 'You have submitted this form too many times. Please wait for 5 minutes.',
+        };
     }
 
     try {
