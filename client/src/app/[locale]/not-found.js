@@ -1,4 +1,4 @@
-import { PrimaryButton } from "@/components/buttons/buttons";
+import { PrimaryButton } from "@/components/buttons";
 import { getTranslations } from "next-intl/server";
 
 export default async function NotFoundPage() {

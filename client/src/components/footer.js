@@ -4,9 +4,49 @@ import phoneIcon from "@/assets/icons/phone.svg"
 import finlandIcon from "@/assets/icons/finland.png"
 import { Link } from "@/libraries/i18n/navigation"
 import Image from "next/image"
-import ResourceList from "./resourceList"
-import ResourceLink from "./resourceItem"
 import { getTranslations } from "next-intl/server"
+
+function ResourceList({ title, children }) {
+    return (
+        <div>
+            <h3 className="mb-5">
+                {title}
+            </h3>
+            <ul className="flex flex-col gap-[24px]">
+                {
+                    children
+                }
+            </ul>
+        </div>
+    )
+};
+
+
+function ResourceLink({ children, href, onNewTap = false }) {
+
+    return (
+        <li>
+            {
+                !onNewTap ?
+                    <Link
+                        className="sm:hover:text-white transition-colors"
+                        href={href}>
+                        {children}
+                    </Link>
+                    :
+                    <a
+                        className="sm:hover:text-white transition-colors"
+                        href={href}
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        {children}
+                    </a>
+            }
+        </li>
+    )
+};
+
+
 const navigationLinks = [
     {
         href: "/",
@@ -48,7 +88,7 @@ export default async function Footer() {
     return (
         <footer
             dir="ltr"
-            className="section-padding bg-(--primary-color-500) pt-[76px]">
+            className="section-padding bg-(--primary-color-500) !pb-0">
             <div className="flex max-w m-auto flex-wrap justify-center sm:justify-between w-full md:px-8 gap-9">
                 <div className="flex flex-wrap justify-center sm:justify-between sm:flex-row gap-[76px]">
                     <ResourceList title={translate("company.title")}>

@@ -1,14 +1,14 @@
 import { getTranslations } from "next-intl/server"
 import "./ourApproachpage.css"
-import Spotlight from "@/components/spotlight/spotlight";
+import Spotlight from "@/components/spotlight";
 import seedBallImage from "@/assets/images/clay-seed-balls.webp";
 import weatherImage from "@/assets/images/cold-weather-2.webp";
 import animalImage from "@/assets/images/wildlife.webp";
 import insectImage from "@/assets/images/insects.webp";
-import SectionHeader from "@/components/sectionHeader/sectionHeader";
-import Card from "@/components/cards/cards";
-import ContactSection from "@/components/contactSection/contactSection";
-import PageHero from "@/components/pageHero/pageHero";
+import SectionHeader from "@/components/sectionHeader";
+import Card from "@/features/our-approach/components/cards";
+import ContactSection from "@/components/contactSection";
+import PageHero from "@/components/pageHero";
 
 export async function generateMetadata({ params }) {
     const { locale } = await params;
@@ -65,7 +65,7 @@ export default async function AboutPage(params) {
             <section className="page-section section-padding items-center">
                 <Spotlight title={translate("seedBall.title")} description={translate("seedBall.description")} imageSrc={seedBallImage} />
             </section>
-            <section className=" page-section section-padding bg-primary-300 py-[76px]">
+            <section className=" page-section section-padding bg-primary-300">
                 <div className="vertical-gap max-w">
                     <SectionHeader title={translate("seedSurvival.title")} description={translate("seedSurvival.description")} />
                     <ul className="grid md:grid-cols-2 md:grid-cols-3 gap-6 justify-items-center">
@@ -79,7 +79,7 @@ export default async function AboutPage(params) {
                     </ul>
                 </div>
             </section>
-            <section className="page-section section-padding sm:py-[76px]">
+            <section className="page-section section-padding">
                 <div className="flex flex-col md:flex-row justify-between items-center w-full max-w gap-6">
                     <SectionHeader
                         title={translate("formulation.title")}
@@ -98,7 +98,7 @@ export default async function AboutPage(params) {
                     </ul>
                 </div>
             </section>
-            <section className="bg-primary-300 py-[76px] sm:py-[160px] section-padding ">
+            <section className="bg-primary-300  section-padding sm:!py-[160px]">
                 <ContactSection
                     title={translate("contact.title")}
                     description={translate("contact.description")}

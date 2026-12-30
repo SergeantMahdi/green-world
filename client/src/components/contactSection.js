@@ -1,4 +1,4 @@
-import { PrimaryButton } from "../buttons/buttons";
+import { PrimaryButton } from "@/components/buttons";
 
 export default function ContactSection({ title, description, href, label }) {
     return (

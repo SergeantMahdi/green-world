@@ -3,7 +3,7 @@
 import LanguageSelector from "./languageSelector";
 import closeButtonImage from "@/assets/icons/close-button.svg"
 import Image from "next/image";
-import SocialMediaLinks from "../socialMediaLinks/socialMediaLinks";
+import SocialMediaLinks from "../socialMediaLinks";
 import NavbarLink from "./navbarLink";
 
 export default function NavbarLinkList({ scrolled }) {

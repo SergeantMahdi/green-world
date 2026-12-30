@@ -1,9 +1,9 @@
-import SectionHeader from "@/components/sectionHeader/sectionHeader";
+import SectionHeader from "@/components/sectionHeader";
 import { getTranslations } from "next-intl/server";
 import Image from "next/image";
 import formImage from "@/assets/images/form-2.webp"
-import SocialMediaLinks from "@/components/socialMediaLinks/socialMediaLinks";
-import Form from "@/app/[locale]/contact/form";
+import SocialMediaLinks from "@/components/socialMediaLinks";
+import Form from "@/features/contact/components/form";
 import { saveContactSubmission } from "@/actions/contact";
 
 export async function generateMetadata({ params }) {
@@ -22,7 +22,7 @@ export default async function ContactPage() {
     const translate = await getTranslations("Contact");
 
     return (
-        <section className="section-padding  w-full flex justify-center items-center my-40">
+        <section className="section-padding  w-full flex justify-center items-center my-11">
 
             <div className="max-w w-full vertical-gap">
 

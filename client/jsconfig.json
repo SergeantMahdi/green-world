@@ -13,11 +13,23 @@
       "@/hooks": [
         "./src/hooks/"
       ],
+      "@/features": [
+        "./src/features/"
+      ],
       "@/libs": [
         "./src/libraries/"
       ],
       "@/actions": [
         "./src/actions/"
+      ],
+      "@/services": [
+        "./src/services/"
+      ],
+      "@/repositories": [
+        "./src/repositories/"
+      ],
+      "@/models": [
+        "./src/models/"
       ],
       "@/*": [
         "./src/*"

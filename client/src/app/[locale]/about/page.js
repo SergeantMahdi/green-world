@@ -1,17 +1,17 @@
 import { getTranslations } from "next-intl/server"
 import "./aboutpage.css"
-import Spotlight from "@/components/spotlight/spotlight";
+import Spotlight from "@/components/spotlight";
 import companyImage from "@/assets/images/company-3.webp"
 import samImage from "@/assets/images/people3.webp"
 import sallyImage from "@/assets/images/people2.webp"
 import davidImage from "@/assets/images/people1.webp"
 import founderImage from "@/assets/images/founder.webp"
-import SectionHeader from "@/components/sectionHeader/sectionHeader";
+import SectionHeader from "@/components/sectionHeader";
 import Image from "next/image";
-import ScrollableList from "@/components/cards/scrollableList";
-import SpecialistCard from "@/components/cards/specialistCard";
-import ContactSection from "@/components/contactSection/contactSection";
-import PageHero from "@/components/pageHero/pageHero";
+import ScrollableList from "@/features/about/components/scrollableList";
+import SpecialistCard from "@/features/about/components/specialistCard";
+import ContactSection from "@/components/contactSection";
+import PageHero from "@/components/pageHero";
 
 export async function generateMetadata({ params }) {
     const { locale } = await params;
@@ -74,7 +74,7 @@ export default async function AboutPage() {
                     </ScrollableList>
                 </div>
             </section>
-            <section className=" page-section section-padding bg-primary-300 py-[76px]">
+            <section className=" page-section section-padding bg-primary-300">
                 <div className="bg-white px-8 py-10 rounded-lg shadow-lg flex items-center flex-col md:flex-row gap-6">
                     <SectionHeader title={translate("founder.title")} description={translate("founder.description")} className="max-w-[45ch]" />
                     <div className="relative image-size w-[464px] !h-[326px] rounded-lg overflow-hidden shadow-md">
@@ -89,7 +89,7 @@ export default async function AboutPage() {
                     </div>
                 </div>
             </section>
-            <section className="py-[76px] sm:py-[160px] section-padding ">
+            <section className="section-padding sm:!py-[160px] ">
                 <ContactSection
                     title={translate("contact.title")}
                     description={translate("contact.description")}
