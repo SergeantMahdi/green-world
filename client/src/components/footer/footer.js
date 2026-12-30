@@ -48,7 +48,7 @@ export default async function Footer() {
     return (
         <footer
             dir="ltr"
-            className="section-padding bg-(--primary-color-500) pt-[76px]">
+            className="section-padding bg-(--primary-color-500) !pb-0">
             <div className="flex max-w m-auto flex-wrap justify-center sm:justify-between w-full md:px-8 gap-9">
                 <div className="flex flex-wrap justify-center sm:justify-between sm:flex-row gap-[76px]">
                     <ResourceList title={translate("company.title")}>

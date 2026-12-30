@@ -109,7 +109,7 @@ export default async function Home() {
         </ProcessList>
       </section>
 
-      <section className="bg-primary-300 page-section section-padding py-[76px]">
+      <section className="bg-primary-300 page-section section-padding">
         <div className="max-w w-full vertical-gap">
           <SectionHeader
             title={translate("feature.title")}
@@ -152,7 +152,7 @@ export default async function Home() {
         />
       </section>
 
-      <section className="bg-primary-300 py-[76px] sm:py-[160px] section-padding ">
+      <section className="bg-primary-300 section-padding sm:!py-[160px] ">
         <ContactSection
           title={translate("contact.title")}
           description={translate("contact.description")}

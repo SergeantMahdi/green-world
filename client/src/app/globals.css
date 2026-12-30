@@ -151,7 +151,7 @@
 }
 
 .section-padding {
-  @apply px-[var(--paddingX-phone)] sm:px-[var(--paddingX-tablet)];
+  @apply px-[var(--paddingX-phone)] sm:px-[var(--paddingX-tablet)] py-[56px] md:py-[76px];
 }
 
 .max-w {

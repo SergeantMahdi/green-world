@@ -21,11 +21,11 @@ export function FeatureList({ children, title, variant = "light" }) {
     const style = variants[variant];
 
     return (
-        <div className={`w-full ${style.container} section-padding py-[36px]`}>
+        <div className={`w-full ${style.container} section-padding !py-[36px]`}>
             <h3 className="mb-6">
                 {title}
             </h3>
-            <ul className={`flex flex-col list-disc ${style.markers} marker:text-2xl sm:marker:text-4xl section-padding`}>
+            <ul className={`flex flex-col list-disc ${style.markers} marker:text-2xl sm:marker:text-4xl px-[36px]`}>
                 {children}
             </ul>
         </div>

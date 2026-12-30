@@ -65,7 +65,7 @@ export default async function AboutPage(params) {
             <section className="page-section section-padding items-center">
                 <Spotlight title={translate("seedBall.title")} description={translate("seedBall.description")} imageSrc={seedBallImage} />
             </section>
-            <section className=" page-section section-padding bg-primary-300 py-[76px]">
+            <section className=" page-section section-padding bg-primary-300">
                 <div className="vertical-gap max-w">
                     <SectionHeader title={translate("seedSurvival.title")} description={translate("seedSurvival.description")} />
                     <ul className="grid md:grid-cols-2 md:grid-cols-3 gap-6 justify-items-center">
@@ -79,7 +79,7 @@ export default async function AboutPage(params) {
                     </ul>
                 </div>
             </section>
-            <section className="page-section section-padding sm:py-[76px]">
+            <section className="page-section section-padding">
                 <div className="flex flex-col md:flex-row justify-between items-center w-full max-w gap-6">
                     <SectionHeader
                         title={translate("formulation.title")}
@@ -98,7 +98,7 @@ export default async function AboutPage(params) {
                     </ul>
                 </div>
             </section>
-            <section className="bg-primary-300 py-[76px] sm:py-[160px] section-padding ">
+            <section className="bg-primary-300  section-padding sm:!py-[160px]">
                 <ContactSection
                     title={translate("contact.title")}
                     description={translate("contact.description")}
