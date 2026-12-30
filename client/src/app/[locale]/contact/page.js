@@ -22,7 +22,7 @@ export default async function ContactPage() {
     const translate = await getTranslations("Contact");
 
     return (
-        <section className="section-padding  w-full flex justify-center items-center my-40">
+        <section className="section-padding  w-full flex justify-center items-center my-11">
 
             <div className="max-w w-full vertical-gap">
 
